@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2027 원천징수 2.2%·주휴수당 계산기 (최저시급 10,700원) | 시트공방스튜디오</title>
+<meta name="description" content="2027년 시행 사업소득 원천징수 2.2%(3.3% → 2.2%) 실수령액과 2027 최저시급 10,700원 기준 주휴수당·월 급여를 바로 계산하세요. 세전·세후 역산과 예외 업종 안내 포함. 무료, 설치 없음.">
+<!-- canonical·og:url·og:image는 배포 주소(https://kokoyoso0920.github.io) 기준입니다. 도메인을 바꾸면 이 주소와 sitemap.xml, robots.txt도 함께 바꾸세요. -->
+<link rel="canonical" href="https://kokoyoso0920.github.io/tax-juhu-2027.html">
+<meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="시트공방스튜디오">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="2027 원천징수 2.2%·주휴수당 계산기 (최저시급 10,700원) | 시트공방스튜디오">
+<meta property="og:description" content="2027년 시행 사업소득 원천징수 2.2%(3.3% → 2.2%) 실수령액과 2027 최저시급 10,700원 기준 주휴수당·월 급여를 바로 계산하세요. 세전·세후 역산과 예외 업종 안내 포함. 무료, 설치 없음.">
+<meta property="og:url" content="https://kokoyoso0920.github.io/tax-juhu-2027.html">
+<meta property="og:image" content="https://kokoyoso0920.github.io/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- ▼ 네이버 서치어드바이저 소유확인: 배포 후 네이버가 준 meta 태그를 이 줄 아래에 추가하세요 -->
+<!-- ▼ Google Search Console 소유확인(URL 접두어 방식): 배포 후 Google이 준 meta 태그를 이 줄 아래에 추가하세요 -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314181F'/%3E%3Crect x='6' y='6' width='8' height='8' rx='2' fill='%234BD08B'/%3E%3Crect x='18' y='6' width='8' height='8' rx='2' fill='%232A7A55'/%3E%3Crect x='6' y='18' width='8' height='8' rx='2' fill='%232A7A55'/%3E%3Crect x='18' y='18' width='8' height='8' rx='2' fill='%234BD08B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2027 원천징수 2.2%·주휴수당 계산기",
+  "url": "https://kokoyoso0920.github.io/tax-juhu-2027.html",
+  "description": "2027년 시행 사업소득 원천징수 2.2%(3.3% → 2.2%) 실수령액과 2027 최저시급 10,700원 기준 주휴수당·월 급여를 바로 계산하세요. 세전·세후 역산과 예외 업종 안내 포함. 무료, 설치 없음.",
+  "applicationCategory": "BusinessApplication",
+  "applicationSubCategory": "계산기",
+  "operatingSystem": "웹 브라우저 (Windows, macOS, Android, iOS)",
+  "browserRequirements": "JavaScript를 지원하는 최신 웹 브라우저",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "시트공방스튜디오",
+    "url": "https://kokoyoso0920.github.io/"
+  },
+  "featureList": [
+    "2027 사업소득 원천징수 2.2%와 2026·예외 3.3% 실수령 비교",
+    "세전 → 실수령, 실수령 → 세전 역산",
+    "2027 최저시급 10,700원 기준 주휴수당·월 급여 계산",
+    "주휴 대상 여부·최저임금 미달 알림",
+    "입력값 브라우저 로컬 저장"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "원천징수 2.2%는 언제부터 적용되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2027년 1월 1일 이후 지급분부터예요. 2026년 12월 31일까지 지급분에는 종전 3.3%가 적용돼요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "어떤 업종이 3.3% 예외인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "대통령령으로 정하는 의료보건 용역, 보험모집인, 방문판매·후원방문판매 판매원, 음료품 계약배달 판매원은 3.3%가 유지돼요. 외국인 직업운동가의 소득은 20%예요. 일반 프리랜서·강사·작가·번역가·디자이너 등은 2.2%가 적용돼요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "3.3%로 뗀 세금은 돌려받을 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "원천징수는 미리 떼는 세금이에요. 다음 해 5월 종합소득세 신고에서 소득·경비·공제를 반영해 실제 세액을 정산하므로, 2.2%로 덜 뗀 만큼 5월에 추가로 낼 수 있고, 많이 뗀 경우에는 돌려받을 수 있어요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "주휴수당은 5인 미만 사업장도 줘야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 주휴수당(근로기준법 제55조 제1항)은 5인 미만 사업장에도 적용돼요. 아르바이트·단시간 근로자도 조건을 채우면 받을 수 있어요. 다만 공휴일 유급휴일과 연차휴가는 5인 이상 사업장에 적용돼요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "주 15시간 미만이면 주휴수당이 없나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "4주 평균 주 소정근로시간이 15시간 미만이면 주휴수당이 발생하지 않아요. 실제 일한 시간이 아니라 근로계약서에 정한 소정근로시간을 기준으로 하고, 연장근로 시간은 넣지 않아요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "지각·조퇴를 하면 주휴수당을 못 받나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "일반적으로 지각·조퇴는 결근과 다르게 보므로, 그 주의 소정근로일을 모두 출근했다면 개근으로 보는 경우가 많아요. 사업장 규정과 구체적 상황에 따라 달라질 수 있으니 고용노동부 상담(1350)에 확인해 보세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "월급에 주휴수당이 포함되어 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "월급제라면 보통 월 급여에 주휴수당이 포함되어 있어요. 2027년 최저임금 월 환산액 2,236,300원도 주 소정근로 40시간에 주휴 8시간을 더한 월 209시간 기준 금액이에요. 시급제라면 주휴수당을 별도로 받아야 해요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "계산 결과가 실제와 다른 이유는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "계산기는 소득세(2%)·지방소득세(0.2%)와 원 단위 절사, 4.345주 월 환산을 단순화한 참고용 도구예요. 시급·근무시간이 매주 달라지거나 연장·야간·휴일 수당이 붙으면 실제 금액과 달라질 수 있어요."
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --ground: #F6F7F9;
+    --card: #FFFFFF;
+    --fill: #F2F3F5;
+    --text: #111214;
+    --quiet: #646971;
+    --key: #111214;
+    --on-key: #FFFFFF;
+    --red: #D9383A;
+    --amber: #B76E00;
+    --green: #147A4B;
+    --track: #E6E8EC;
+    --r-card: 20px;
+    --r-part: 12px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #101114;
+      --card: #1A1C21;
+      --fill: rgb(255 255 255 / .08);
+      --text: #F4F5F7;
+      --quiet: #B0B5C0;
+      --key: #F4F5F7;
+      --on-key: #111214;
+      --red: #FF6B6D;
+      --amber: #F5B841;
+      --green: #4BD08B;
+      --track: rgb(255 255 255 / .12);
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--ground);
+    color: var(--text);
+    font-family: "Pretendard Variable", Pretendard, system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    font-variant-numeric: tabular-nums;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-tap-highlight-color: transparent;
+    padding: 16px 16px calc(32px + env(safe-area-inset-bottom));
+  }
+  .wrap { max-width: 960px; margin: 0 auto; display: grid; gap: 14px; }
+  header { display: flex; flex-direction: column; gap: 6px; padding: 4px 2px 2px; }
+  h1 { margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; text-wrap: balance; }
+  .sub { margin: 0; font-size: 13px; color: var(--quiet); line-height: 1.45; }
+
+  .seg {
+    display: grid; grid-template-columns: 1fr 1fr;
+    background: var(--fill); padding: 4px; border-radius: 14px; gap: 4px;
+  }
+  .seg button {
+    appearance: none; border: 0; background: transparent; color: var(--quiet);
+    font: inherit; font-size: 14px; font-weight: 600; min-height: 44px;
+    border-radius: 10px; cursor: pointer;
+    transition: transform 120ms ease-out, background 160ms ease-out, color 160ms ease-out;
+  }
+  .seg button[aria-pressed="true"] {
+    background: var(--card); color: var(--text); box-shadow: 0 2px 8px rgb(0 0 0 / .08);
+  }
+  .seg button:active { transform: scale(.97); }
+
+  .grid { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 760px) {
+    .grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); align-items: start; }
+  }
+  .col { display: grid; gap: 14px; min-width: 0; }
+  .card {
+    background: var(--card); border-radius: var(--r-card);
+    padding: 18px; display: grid; gap: 14px; min-width: 0;
+  }
+  .card-dark {
+    background: #14181F; color: #FFFFFF; border-radius: var(--r-card);
+    padding: 20px 18px; display: grid; gap: 12px;
+  }
+  .card-dark .quiet { color: rgb(255 255 255 / .72); }
+  .card-title { margin: 0; font-size: 15px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .hero-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .hero-num { font-size: 36px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.08; }
+  .hero-num .unit { font-size: 20px; font-weight: 600; color: rgb(255 255 255 / .72); margin-left: 2px; }
+  .badge { font-size: 12px; font-weight: 700; padding: 5px 10px; border-radius: 999px; white-space: nowrap; }
+  .badge.ok { background: rgb(75 208 139 / .2); color: #7EEBB0; }
+  .badge.warn { background: rgb(245 184 65 / .22); color: #FFD16B; }
+  .badge.bad { background: rgb(255 107 109 / .22); color: #FF9EA0; }
+
+  .meta-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .meta-tile { background: rgb(255 255 255 / .09); border-radius: 12px; padding: 10px; display: grid; gap: 2px; }
+  .meta-tile .k { font-size: 11px; color: rgb(255 255 255 / .68); }
+  .meta-tile .v { font-size: 14px; font-weight: 700; color: #FFFFFF; }
+
+  .pill-row { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; min-width: 0; }
+  .pill-row::-webkit-scrollbar { display: none; }
+  .chip {
+    appearance: none; border: 0; background: var(--fill); color: var(--text);
+    font: inherit; font-size: 13px; font-weight: 600; padding: 0 14px; min-height: 44px;
+    border-radius: 999px; cursor: pointer; white-space: nowrap; flex: 0 0 auto;
+    transition: transform 120ms ease-out, background 150ms ease-out, color 150ms ease-out;
+  }
+  .chip[aria-pressed="true"] { background: var(--key); color: var(--on-key); }
+  .chip:active { transform: scale(.96); }
+
+  .fields { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+  .field { display: grid; gap: 6px; min-width: 0; }
+  .field.full { grid-column: 1 / -1; }
+  .field label { font-size: 12px; color: var(--quiet); font-weight: 600; }
+  .input-wrap { position: relative; display: flex; align-items: center; }
+  .input-wrap input {
+    width: 100%; appearance: none; border: 0; background: var(--fill); color: var(--text);
+    font: inherit; font-size: 15px; font-weight: 600; min-height: 46px;
+    border-radius: var(--r-part); padding: 0 38px 0 12px; outline: none;
+    transition: box-shadow 120ms ease-out;
+  }
+  .input-wrap input:focus { box-shadow: 0 0 0 2px var(--key); }
+  .input-wrap .u { position: absolute; right: 12px; font-size: 12px; color: var(--quiet); pointer-events: none; }
+
+  .check-row {
+    display: flex; align-items: center; justify-content: space-between;
+    background: var(--fill); border-radius: var(--r-part); padding: 0 14px; min-height: 48px;
+    cursor: pointer; font-size: 14px; font-weight: 600;
+  }
+  .check-row input {
+    appearance: none; width: 22px; height: 22px; border-radius: 7px;
+    border: 1.5px solid var(--quiet); background: transparent; margin: 0; cursor: pointer;
+    position: relative; flex: 0 0 auto;
+  }
+  .check-row input:checked { background: var(--key); border-color: var(--key); }
+  .check-row input:checked::after {
+    content: ""; position: absolute; left: 6px; top: 2px; width: 6px; height: 11px;
+    border: solid var(--on-key); border-width: 0 2.2px 2.2px 0; transform: rotate(45deg);
+  }
+
+  .cmp-list { display: grid; gap: 12px; }
+  .cmp-row { display: grid; gap: 6px; }
+  .cmp-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .cmp-name { font-size: 14px; font-weight: 700; }
+  .cmp-val { font-size: 15px; font-weight: 800; }
+  .cmp-val.ok { color: var(--green); }
+  .cmp-val.warn { color: var(--amber); }
+  .cmp-val.bad { color: var(--red); }
+  .bar-track { height: 8px; border-radius: 999px; background: var(--track); overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 999px; transition: width 180ms ease-out; }
+  .bar-fill.ok { background: var(--green); }
+  .bar-fill.muted { background: var(--quiet); }
+  .cmp-sub { display: flex; justify-content: space-between; font-size: 12px; color: var(--quiet); gap: 8px; }
+
+  .hidden { display: none !important; }
+  .note { margin: 0; font-size: 12px; color: var(--quiet); line-height: 1.5; }
+  .cta {
+    display: flex; align-items: center; justify-content: center; text-decoration: none;
+    background: var(--key); color: var(--on-key); font-size: 14px; font-weight: 700;
+    min-height: 48px; border-radius: 14px; padding: 0 16px; text-align: center;
+    transition: transform 120ms ease-out;
+  }
+  .cta:active { transform: scale(.98); }
+  /* ===== Shared site chrome & article (calc-hub) ===== */
+  :root { --brand: #147A4B; --brand-bg: #E8F6EE; }
+  @media (prefers-color-scheme: dark) {
+    :root { --brand: #4BD08B; --brand-bg: rgb(75 208 139 / .16); }
+  }
+  .site-nav {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 8px 14px; flex-wrap: wrap; padding: 2px 2px 4px;
+  }
+  .brand {
+    display: inline-flex; align-items: center; gap: 8px;
+    text-decoration: none; color: var(--text);
+    font-size: 15px; font-weight: 800; letter-spacing: -0.02em;
+  }
+  .brand-mark {
+    width: 26px; height: 26px; border-radius: 8px; flex: 0 0 auto;
+    background: var(--key); color: var(--on-key);
+    display: inline-grid; place-items: center;
+  }
+  .brand-mark svg { display: block; }
+  .site-links { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; }
+  .site-links a {
+    color: var(--quiet); text-decoration: none; font-size: 13px; font-weight: 600;
+    padding: 8px 0; line-height: 1.2;
+  }
+  .site-links a:hover { color: var(--text); }
+  .site-links a[aria-current="page"] {
+    color: var(--text); text-decoration: underline; text-underline-offset: 4px;
+    text-decoration-thickness: 2px;
+  }
+
+  main { display: grid; gap: 14px; min-width: 0; }
+  .article { display: grid; gap: 14px; min-width: 0; }
+  .section-card {
+    background: var(--card); border-radius: var(--r-card); padding: 20px 18px;
+    display: grid; gap: 12px; min-width: 0;
+  }
+  .section-card h2 {
+    margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em;
+    line-height: 1.32; text-wrap: balance;
+  }
+  .section-card h3 { margin: 8px 0 0; font-size: 15px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.45; }
+  .section-card p, .section-card li { margin: 0; font-size: 14px; line-height: 1.72; }
+  .section-card ul, .section-card ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+  .eyebrow { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .04em; color: var(--brand); }
+  .small { font-size: 12px !important; line-height: 1.6 !important; color: var(--quiet) !important; }
+  a.inline-link { color: var(--brand); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -2px; padding: 2px; }
+  table.data { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 460px; }
+  table.data th, table.data td {
+    text-align: right; padding: 9px 10px; border-bottom: 1px solid var(--track); white-space: nowrap;
+  }
+  table.data th:first-child, table.data td:first-child { text-align: left; }
+  table.data thead th { color: var(--quiet); font-weight: 600; font-size: 12px; }
+  table.data td strong { font-weight: 800; }
+  table.data tbody tr:last-child td { border-bottom: 0; }
+  details.faq { background: var(--fill); border-radius: var(--r-part); padding: 0 14px; }
+  details.faq summary {
+    cursor: pointer; list-style: none; padding: 13px 26px 13px 0;
+    font-size: 14px; font-weight: 700; line-height: 1.45; position: relative;
+  }
+  details.faq summary::-webkit-details-marker { display: none; }
+  details.faq summary::after {
+    content: "+"; position: absolute; right: 2px; top: 10px;
+    font-size: 19px; font-weight: 600; color: var(--quiet); line-height: 1.4;
+  }
+  details.faq[open] summary::after { content: "–"; }
+  details.faq .faq-a { padding: 0 0 14px; font-size: 14px; line-height: 1.72; color: var(--quiet); }
+  details.faq .faq-a p { margin: 0 0 8px; font-size: 14px; line-height: 1.72; }
+  details.faq .faq-a p:last-child { margin-bottom: 0; }
+  .cta-stack { display: grid; gap: 8px; }
+  .cta-alt { background: var(--fill) !important; color: var(--text) !important; }
+  .cta-row { display: grid; gap: 8px; grid-template-columns: 1fr; }
+  @media (min-width: 560px) { .cta-row { grid-template-columns: 1fr 1fr; } }
+  .site-footer { display: grid; gap: 8px; padding: 8px 4px 6px; font-size: 12px; line-height: 1.65; color: var(--quiet); }
+  .site-footer p { margin: 0; }
+  .site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .site-footer a { color: var(--quiet); text-decoration: underline; text-underline-offset: 2px; }
+  .ad-slot {
+    min-height: 90px; display: grid; place-items: center; border-radius: var(--r-part);
+    background: var(--fill); color: var(--quiet); font-size: 12px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="site-nav" aria-label="사이트 메뉴">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="5" height="5" rx="1.2" fill="currentColor"/><rect x="8" y="1" width="5" height="5" rx="1.2" fill="currentColor" opacity=".55"/><rect x="1" y="8" width="5" height="5" rx="1.2" fill="currentColor" opacity=".55"/><rect x="8" y="8" width="5" height="5" rx="1.2" fill="currentColor"/></svg></span>
+      시트공방스튜디오
+    </a>
+    <div class="site-links">
+      <a href="index.html">계산기 홈</a>
+      <a href="delivery-margin.html">배달앱 계산기</a>
+      <a href="tax-juhu-2027.html" aria-current="page">원천징수·주휴 계산기</a>
+      <a href="about.html">소개</a>
+    </div>
+  </nav>
+  <header>
+    <h1>2027 원천징수 2.2%·주휴수당 계산기</h1>
+    <p class="sub">2027년 1월 1일 시행 사업소득 2.2%(법률 제22151호)와 최저임금 10,700원을 바로 반영했어요.</p>
+  </header>
+
+  <main>
+  <!--
+    [애드센스 광고 슬롯 자리 — 승인 후 사용]
+    승인 전에는 광고 스크립트를 전혀 넣지 않습니다. (가짜 AdSense ID 없음)
+    승인 후: ① 이 페이지의 head에 AdSense 계정에서 발급받은 실제 스크립트를 추가하고
+             ② AdSense '광고 단위'에서 만든 광고 코드를 이 주석 대신 붙여넣으세요.
+    준비된 스타일: 광고를 감쌀 박스에 class="ad-slot" 을 주면 됩니다.
+  -->
+
+
+  <div class="seg" role="group" aria-label="계산 모드">
+    <button type="button" id="tabTax" aria-pressed="true">원천징수 2.2%</button>
+    <button type="button" id="tabJuhu" aria-pressed="false">주휴수당·월급</button>
+  </div>
+
+  <!-- Mode 1: Tax 2.2% vs 3.3% -->
+  <div class="grid" id="viewTax">
+    <div class="col">
+      <section class="card">
+        <div class="card-title"><span>계산 방식</span><span class="sub">탭해서 전환</span></div>
+        <div class="seg" role="group" aria-label="원천징수 방향">
+          <button type="button" id="dirGross" aria-pressed="true">세전 → 실수령</button>
+          <button type="button" id="dirNet" aria-pressed="false">실수령 → 세전 역산</button>
+        </div>
+
+        <div class="card-title" style="margin-top:2px;"><span>빠른 금액</span></div>
+        <div class="pill-row" id="taxChips"></div>
+
+        <div class="fields">
+          <div class="field full">
+            <label for="taxAmount" id="taxAmountLabel">계약 금액 (세전)</label>
+            <div class="input-wrap">
+              <input id="taxAmount" type="number" inputmode="numeric" min="0" step="10000">
+              <span class="u">원</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="col">
+      <section class="card-dark" aria-live="polite">
+        <div class="hero-row">
+          <span class="quiet" id="taxHeroLabel" style="font-size:13px;font-weight:600;">2027년 2.2% 실수령액</span>
+          <span class="badge ok" id="taxHeroBadge">2027 시행</span>
+        </div>
+        <div class="hero-num" id="taxHeroVal">0<span class="unit">원</span></div>
+        <div class="meta-grid">
+          <div class="meta-tile">
+            <span class="k">소득세 (2%)</span>
+            <span class="v" id="taxInc">0원</span>
+          </div>
+          <div class="meta-tile">
+            <span class="k">지방세 (0.2%)</span>
+            <span class="v" id="taxLoc">0원</span>
+          </div>
+          <div class="meta-tile">
+            <span class="k">2026 대비</span>
+            <span class="v" id="taxDiff">+0원</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-title"><span>2027년(2.2%) vs 2026년(3.3%) 비교</span></div>
+        <div class="cmp-list" id="taxCmp"></div>
+        <p class="note">
+          2027년 1월 1일 이후 <strong>지급분</strong>부터 일반 인적용역 사업소득 원천징수율이 3.3% → 2.2%로 낮아져요.
+          단, 의료보건 용역·보험모집인·방문판매·음료품 계약배달 등 일부 예외 업종은 3.3%가 유지돼요.
+        </p>
+      </section>
+    </div>
+  </div>
+
+  <!-- Mode 2: Juhu Allowance -->
+  <div class="grid hidden" id="viewJuhu">
+    <div class="col">
+      <section class="card">
+        <div class="card-title"><span>알바·직원 근무 조건</span><span class="sub">2027 최저 10,700원</span></div>
+        <div class="pill-row" id="juhuChips"></div>
+
+        <div class="fields">
+          <div class="field full">
+            <label for="hourly">시급</label>
+            <div class="input-wrap">
+              <input id="hourly" type="number" inputmode="numeric" min="0" step="100">
+              <span class="u">원</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="daysPerWeek">주 근무일수</label>
+            <div class="input-wrap">
+              <input id="daysPerWeek" type="number" inputmode="numeric" min="1" max="7" step="1">
+              <span class="u">일</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="hoursPerDay">하루 근무시간</label>
+            <div class="input-wrap">
+              <input id="hoursPerDay" type="number" inputmode="decimal" min="0.5" max="12" step="0.5">
+              <span class="u">시간</span>
+            </div>
+          </div>
+        </div>
+
+        <label class="check-row" for="attendedAll">
+          <span>소정근로일 개근했어요</span>
+          <input id="attendedAll" type="checkbox">
+        </label>
+      </section>
+    </div>
+
+    <div class="col">
+      <section class="card-dark" aria-live="polite">
+        <div class="hero-row">
+          <span class="quiet" style="font-size:13px;font-weight:600;">예상 월 총급여 (주휴 포함)</span>
+          <span class="badge ok" id="juhuBadge">주휴 대상</span>
+        </div>
+        <div class="hero-num" id="juhuMonthVal">0<span class="unit">원</span></div>
+        <div class="meta-grid">
+          <div class="meta-tile">
+            <span class="k">주 근무시간</span>
+            <span class="v" id="juhuWeekH">0시간</span>
+          </div>
+          <div class="meta-tile">
+            <span class="k">주휴수당(주)</span>
+            <span class="v" id="juhuWeekPay">0원</span>
+          </div>
+          <div class="meta-tile">
+            <span class="k">2.2% 참고 실수령</span>
+            <span class="v" id="juhuNet22">0원</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-title"><span>주급·월급 구성 (4.345주 기준)</span></div>
+        <div class="cmp-list" id="juhuBreakdown"></div>
+        <p class="note" id="juhuNote">
+          주 15시간 이상·개근 시 주휴수당이 발생해요 (5인 미만 사업장도 동일). 연장·야간·휴일 가산수당 및 4대보험은 별도예요.
+        </p>
+      </section>
+    </div>
+  </div>
+
+  <section class="section-card">
+    <p class="note">참고용 계산기이며 실제 세무·노무 확정 시에는 국세청·고용노동부 기준을 확인해 주세요. 매장 직원 전체 급여대장이나 B2B 견적·미수금 관리가 필요하면 아래 엑셀 키트를 바로 열 수 있어요.</p>
+    <div class="cta-row">
+      <a class="cta" href="https://kmong.com/gig/985174" target="_blank" rel="noopener">3호 매장 근태·급여 엑셀 보기 (크몽)</a>
+      <a class="cta cta-alt" href="https://kmong.com/gig/985082" target="_blank" rel="noopener">5호 B2B 견적·미수금 엑셀 보기 (크몽)</a>
+    </div>
+    <p class="small">무료 계산기 홈: <a class="inline-link" href="index.html">계산기 홈으로 →</a> · 배달앱 계산기: <a class="inline-link" href="delivery-margin.html">배달앱 순이익·판매가 역산기 →</a></p>
+  </section>
+
+  <!--
+    [애드센스 광고 슬롯 자리 — 승인 후 사용]
+    승인 전에는 광고 스크립트를 전혀 넣지 않습니다. (가짜 AdSense ID 없음)
+    승인 후: ① 이 페이지의 head에 AdSense 계정에서 발급받은 실제 스크립트를 추가하고
+             ② AdSense '광고 단위'에서 만든 광고 코드를 이 주석 대신 붙여넣으세요.
+    준비된 스타일: 광고를 감쌀 박스에 class="ad-slot" 을 주면 됩니다.
+  -->
+
+  <div class="article">
+    <section class="section-card" id="guide">
+      <p class="eyebrow">사용 가이드</p>
+      <h2>원천징수·주휴수당 계산기, 이렇게 쓰세요</h2>
+      <ol>
+        <li><strong>탭 선택</strong> — 위쪽에서 '원천징수 2.2%' 또는 '주휴수당·월급' 중 계산할 항목을 고르세요.</li>
+        <li><strong>원천징수 계산</strong> — '세전 → 실수령'은 계약 금액을 넣으면 실수령액을, '실수령 → 세전 역산'은 받고 싶은 금액을 넣으면 필요한 계약 금액을 알려줘요. 2027년 2.2%와 2026년·예외 업종 3.3%를 나란히 비교해 줘요.</li>
+        <li><strong>주휴수당 계산</strong> — 시급, 주 근무일수, 하루 근무시간, 소정근로일 개근 여부를 넣으면 주휴수당과 월 총급여(4.345주 기준)가 나와요. 시급이 2027년 최저임금(10,700원)보다 낮으면 '최저임금 미달' 배지가 떠요.</li>
+        <li><strong>값 저장</strong> — 입력값은 이 브라우저(localStorage)에 자동 저장돼 다음에 열어도 그대로예요. 서버로 전송되지 않아요.</li>
+      </ol>
+    </section>
+
+    <section class="section-card" id="tax-guide">
+      <p class="eyebrow">2027 원천징수</p>
+      <h2>2027년부터 프리랜서 원천징수는 3.3% → 2.2%</h2>
+      <p>2027년 1월 1일 이후 지급분부터 원천징수대상 사업소득의 원천징수세율이 소득세 3%에서 2%로, 지방소득세는 0.3%에서 0.2%로 낮아져요. 합계 기준으로 <strong>3.3% → 2.2%</strong>예요(소득세법 제129조, 2026년 12월 22일 일부개정 법률 제22151호, 2027년 1월 1일 시행).</p>
+      <h3>계약 금액별 실수령 차이</h3>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th scope="col">계약 금액(세전)</th><th scope="col">2027년 2.2% 세금</th><th scope="col">2027년 실수령</th><th scope="col">기존 3.3% 세금</th><th scope="col">실수령 차이</th></tr></thead>
+          <tbody>
+            <tr><td>1,000,000원</td><td>22,000원</td><td><strong>978,000원</strong></td><td>33,000원</td><td>+11,000원</td></tr>
+            <tr><td>2,000,000원</td><td>44,000원</td><td><strong>1,956,000원</strong></td><td>66,000원</td><td>+22,000원</td></tr>
+            <tr><td>3,000,000원</td><td>66,000원</td><td><strong>2,934,000원</strong></td><td>99,000원</td><td>+33,000원</td></tr>
+            <tr><td>5,000,000원</td><td>110,000원</td><td><strong>4,890,000원</strong></td><td>165,000원</td><td>+55,000원</td></tr>
+            <tr><td>10,000,000원</td><td>220,000원</td><td><strong>9,780,000원</strong></td><td>330,000원</td><td>+110,000원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">※ 소득세(2%)와 지방소득세(소득세의 10% = 0.2%)를 원 단위 절사 기준으로 계산한 참고 금액이에요.</p>
+      <h3>2.2%가 적용되는 소득과 3.3%가 유지되는 예외</h3>
+      <p>강사·작가·번역가·디자이너·프로그래머·컨설턴트처럼 사업소득 원천징수 대상 인적용역은 2.2%가 적용돼요. 다만 소득세법 제129조 제1항 제3호 각 목에 해당하는 아래 소득은 3%(지방소득세 포함 3.3%)가 유지돼요.</p>
+      <ul>
+        <li><strong>의료보건 용역</strong> — 대통령령으로 정하는 의료보건 용역에서 발생하는 소득</li>
+        <li><strong>보험모집인</strong> — 독립된 자격으로 보험가입자를 모집하고 실적에 따라 모집수당 등을 받는 소득</li>
+        <li><strong>방문판매·후원방문판매 판매원</strong> — 방문판매업자를 대신해 판매하고 판매수당 등을 받거나 후원방문판매조직에 판매원으로 가입해 후원수당 등을 받는 소득</li>
+        <li><strong>음료품 계약배달 판매원</strong> — 사업장을 개설하지 않고 일반 소비자를 대상으로 음료품을 배달하고 판매수당 등을 받는 소득</li>
+        <li><strong>외국인 직업운동가</strong> — 프로스포츠구단과 계약해 용역을 제공하고 받는 소득은 20%</li>
+      </ul>
+      <p class="small">원천징수는 세금을 미리 떼는 제도예요. 실제 낼 세금은 다음 해 5월 종합소득세 신고에서 소득·경비·공제에 따라 정산되므로, 2.2%로 덜 뗀 만큼 5월에 추가로 낼 수 있고 반대로 많이 뗀 경우에는 돌려받을 수 있어요.</p>
+    </section>
+
+    <section class="section-card" id="juhu-guide">
+      <p class="eyebrow">2027 최저임금·주휴수당</p>
+      <h2>2027년 최저시급 10,700원, 주휴수당은 이렇게 계산해요</h2>
+      <p>2027년 1월 1일부터 최저시급은 10,700원이에요(2026년 10,320원 대비 380원, 3.7% 인상). 주 소정근로 40시간·월 209시간 기준 최저임금 월 환산액은 <strong>2,236,300원</strong>이에요.</p>
+      <h3>주휴수당을 받는 조건</h3>
+      <ol>
+        <li>4주 평균 1주 소정근로시간이 <strong>15시간 이상</strong></li>
+        <li>그 주의 소정근로일을 <strong>모두 출근(개근)</strong></li>
+        <li>그 주 근로관계가 유지될 것 — 상시근로자 5인 미만 사업장과 아르바이트에도 똑같이 적용돼요.</li>
+      </ol>
+      <h3>계산 공식</h3>
+      <p>주휴시간 = 1주 소정근로시간 ÷ 40 × 8(최대 8시간) · 주휴수당 = 주휴시간 × 시급. 연장근로 시간은 넣지 않고 근로계약서에 정한 시간(소정근로시간)으로 계산해요.</p>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th scope="col">1주 근무시간</th><th scope="col">주휴시간</th><th scope="col">주휴수당(10,700원)</th><th scope="col">주급 합계(근무+주휴)</th></tr></thead>
+          <tbody>
+            <tr><td>15시간</td><td>3시간</td><td><strong>32,100원</strong></td><td>192,600원</td></tr>
+            <tr><td>20시간</td><td>4시간</td><td><strong>42,800원</strong></td><td>256,800원</td></tr>
+            <tr><td>25시간</td><td>5시간</td><td><strong>53,500원</strong></td><td>321,000원</td></tr>
+            <tr><td>30시간</td><td>6시간</td><td><strong>64,200원</strong></td><td>385,200원</td></tr>
+            <tr><td>40시간</td><td>8시간</td><td><strong>85,600원</strong></td><td>513,600원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">※ 계산기의 월 환산은 4.345주 기준이에요. 실제 월별 근무일수에 따라 차이가 날 수 있고, 연장·야간·휴일 가산수당과 4대보험·소득세 공제는 별도예요.</p>
+    </section>
+
+    <section class="section-card" id="faq">
+      <p class="eyebrow">FAQ</p>
+      <h2>자주 묻는 질문</h2>
+      <details class="faq"><summary>원천징수 2.2%는 언제부터 적용되나요?</summary><div class="faq-a"><p>2027년 1월 1일 이후 지급분부터예요. 2026년 12월 31일까지 지급분에는 종전 3.3%가 적용돼요.</p></div></details>
+      <details class="faq"><summary>어떤 업종이 3.3% 예외인가요?</summary><div class="faq-a"><p>대통령령으로 정하는 의료보건 용역, 보험모집인, 방문판매·후원방문판매 판매원, 음료품 계약배달 판매원은 3.3%가 유지돼요. 외국인 직업운동가의 소득은 20%예요. 일반 프리랜서·강사·작가·번역가·디자이너 등은 2.2%가 적용돼요.</p></div></details>
+      <details class="faq"><summary>3.3%로 뗀 세금은 돌려받을 수 있나요?</summary><div class="faq-a"><p>원천징수는 미리 떼는 세금이에요. 다음 해 5월 종합소득세 신고에서 소득·경비·공제를 반영해 실제 세액을 정산하므로, 2.2%로 덜 뗀 만큼 5월에 추가로 낼 수 있고, 많이 뗀 경우에는 돌려받을 수 있어요.</p></div></details>
+      <details class="faq"><summary>주휴수당은 5인 미만 사업장도 줘야 하나요?</summary><div class="faq-a"><p>네. 주휴수당(근로기준법 제55조 제1항)은 5인 미만 사업장에도 적용돼요. 아르바이트·단시간 근로자도 조건을 채우면 받을 수 있어요. 다만 공휴일 유급휴일과 연차휴가는 5인 이상 사업장에 적용돼요.</p></div></details>
+      <details class="faq"><summary>주 15시간 미만이면 주휴수당이 없나요?</summary><div class="faq-a"><p>4주 평균 주 소정근로시간이 15시간 미만이면 주휴수당이 발생하지 않아요. 실제 일한 시간이 아니라 근로계약서에 정한 소정근로시간을 기준으로 하고, 연장근로 시간은 넣지 않아요.</p></div></details>
+      <details class="faq"><summary>지각·조퇴를 하면 주휴수당을 못 받나요?</summary><div class="faq-a"><p>일반적으로 지각·조퇴는 결근과 다르게 보므로, 그 주의 소정근로일을 모두 출근했다면 개근으로 보는 경우가 많아요. 사업장 규정과 구체적 상황에 따라 달라질 수 있으니 고용노동부 상담(1350)에 확인해 보세요.</p></div></details>
+      <details class="faq"><summary>월급에 주휴수당이 포함되어 있나요?</summary><div class="faq-a"><p>월급제라면 보통 월 급여에 주휴수당이 포함되어 있어요. 2027년 최저임금 월 환산액 2,236,300원도 주 소정근로 40시간에 주휴 8시간을 더한 월 209시간 기준 금액이에요. 시급제라면 주휴수당을 별도로 받아야 해요.</p></div></details>
+      <details class="faq"><summary>계산 결과가 실제와 다른 이유는 무엇인가요?</summary><div class="faq-a"><p>계산기는 소득세(2%)·지방소득세(0.2%)와 원 단위 절사, 4.345주 월 환산을 단순화한 참고용 도구예요. 시급·근무시간이 매주 달라지거나 연장·야간·휴일 수당이 붙으면 실제 금액과 달라질 수 있어요.</p></div></details>
+    </section>
+
+    <section class="section-card" id="related">
+      <p class="eyebrow">함께 쓰면 좋은 엑셀</p>
+      <h2>매장 급여대장과 B2B 견적·미수금 관리까지</h2>
+      <p>직원이 여러 명이라면 근태·주휴수당·급여명세서를 매달 손으로 계산하기 번거로워요. 크몽 '시트공방스튜디오'의 엑셀 키트로 정리해 보세요.</p>
+      <div class="cta-row">
+        <a class="cta" href="https://kmong.com/gig/985174" target="_blank" rel="noopener">3호 매장 근태·급여 엑셀 보기 (크몽)</a>
+        <a class="cta cta-alt" href="https://kmong.com/gig/985082" target="_blank" rel="noopener">5호 B2B 견적·미수금 엑셀 보기 (크몽)</a>
+      </div>
+      <p class="small">다른 계산기: <a class="inline-link" href="delivery-margin.html">배달앱 순이익·판매가 역산기 →</a> · <a class="inline-link" href="index.html">전체 계산기 및 엑셀 상품 모아보기 →</a></p>
+    </section>
+  </div>
+  </main>
+
+  <footer class="site-footer">
+    <nav aria-label="바닥글 메뉴">
+      <a href="index.html">계산기 홈</a>
+      <a href="delivery-margin.html">배달앱 순이익 계산기</a>
+      <a href="tax-juhu-2027.html">2027 원천징수·주휴수당 계산기</a>
+      <a href="about.html">사이트 소개</a>
+      <a href="privacy.html">개인정보처리방침</a>
+    </nav>
+    <p>이 사이트의 계산 결과와 글은 일반적인 참고 정보이며 세무·노무·법률 자문이 아닙니다. 세율·수수료율·최저임금 등은 법령과 계약에 따라 달라질 수 있으니 공식 기관과 정산서를 확인해 주세요.</p>
+    <p>© 2026 시트공방스튜디오 · 무료 계산기 2종</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  const MIN_WAGE_2027 = 10700;
+  const WEEKS_PER_MONTH = 4.345;
+  const TAX_PRESETS = [500000, 1000000, 2000000, 3000000, 5000000];
+  const JUHU_PRESETS = [
+    { id: "wknd", label: "주말 14시간", h: 10700, d: 2, t: 7 },
+    { id: "part", label: "주 20시간 알바", h: 10700, d: 4, t: 5 },
+    { id: "full", label: "주 40시간 정규", h: 10700, d: 5, t: 8 }
+  ];
+
+  const KEYS = {
+    tab: "tj_tab",
+    dir: "tj_dir",
+    taxAmount: "tj_taxAmount",
+    hourly: "tj_hourly",
+    daysPerWeek: "tj_daysPerWeek",
+    hoursPerDay: "tj_hoursPerDay",
+    attendedAll: "tj_attendedAll"
+  };
+
+  const DEFAULTS = {
+    tab: "tax",
+    dir: "gross",
+    taxAmount: 2000000,
+    hourly: 10700,
+    daysPerWeek: 4,
+    hoursPerDay: 5,
+    attendedAll: "true"
+  };
+
+  const $ = (id) => document.getElementById(id);
+  const won = (n) => Math.round(n).toLocaleString("ko-KR") + "원";
+  const get = (k) => {
+    try { const v = localStorage.getItem(KEYS[k]); return v === null ? DEFAULTS[k] : v; }
+    catch (_) { return DEFAULTS[k]; }
+  };
+  const set = (k, v) => { try { localStorage.setItem(KEYS[k], String(v)); } catch (_) {} };
+
+  let tab = get("tab") === "juhu" ? "juhu" : "tax";
+  let dir = get("dir") === "net" ? "net" : "gross";
+
+  $("taxAmount").value = get("taxAmount");
+  $("hourly").value = get("hourly");
+  $("daysPerWeek").value = get("daysPerWeek");
+  $("hoursPerDay").value = get("hoursPerDay");
+  $("attendedAll").checked = get("attendedAll") !== "false";
+
+  function applyTab() {
+    const isTax = tab === "tax";
+    $("tabTax").setAttribute("aria-pressed", String(isTax));
+    $("tabJuhu").setAttribute("aria-pressed", String(!isTax));
+    $("viewTax").classList.toggle("hidden", !isTax);
+    $("viewJuhu").classList.toggle("hidden", isTax);
+  }
+
+  function applyDir() {
+    const isGross = dir === "gross";
+    $("dirGross").setAttribute("aria-pressed", String(isGross));
+    $("dirNet").setAttribute("aria-pressed", String(!isGross));
+    $("taxAmountLabel").textContent = isGross ? "계약 금액 (세전)" : "원하는 실수령액 (세후)";
+  }
+
+  // Preset chips
+  TAX_PRESETS.forEach((amt) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "chip";
+    b.textContent = (amt / 10000) + "만 원";
+    b.addEventListener("click", () => {
+      $("taxAmount").value = amt;
+      set("taxAmount", amt);
+      calcTax();
+    });
+    $("taxChips").appendChild(b);
+  });
+
+  JUHU_PRESETS.forEach((p) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "chip";
+    b.textContent = p.label;
+    b.addEventListener("click", () => {
+      $("hourly").value = p.h; $("daysPerWeek").value = p.d; $("hoursPerDay").value = p.t;
+      set("hourly", p.h); set("daysPerWeek", p.d); set("hoursPerDay", p.t);
+      calcJuhu();
+    });
+    $("juhuChips").appendChild(b);
+  });
+
+  function calcTax() {
+    const raw = Math.max(0, parseFloat($("taxAmount").value) || 0);
+    const isGross = dir === "gross";
+
+    const gross27 = isGross ? raw : Math.ceil((raw / (1 - 0.022)) / 10) * 10;
+    const inc27 = Math.floor(gross27 * 0.02);
+    const loc27 = Math.floor(gross27 * 0.002);
+    const tax27 = inc27 + loc27;
+    const net27 = gross27 - tax27;
+
+    const gross26 = isGross ? raw : Math.ceil((raw / (1 - 0.033)) / 10) * 10;
+    const tax26 = Math.floor(gross26 * 0.03) + Math.floor(gross26 * 0.003);
+    const net26 = gross26 - tax26;
+
+    const diff = isGross ? (net27 - net26) : (gross26 - gross27);
+
+    $("taxHeroLabel").textContent = isGross ? "2027년 2.2% 실수령액" : "2027년 2.2% 필요 계약금액";
+    $("taxHeroVal").innerHTML = `${Math.round(isGross ? net27 : gross27).toLocaleString("ko-KR")}<span class="unit">원</span>`;
+    $("taxInc").textContent = won(inc27);
+    $("taxLoc").textContent = won(loc27);
+    $("taxDiff").textContent = (diff >= 0 ? "+" : "") + won(diff);
+
+    const maxV = Math.max(1, gross27, gross26, net27, net26);
+    const main27 = isGross ? net27 : gross27;
+    const main26 = isGross ? net26 : gross26;
+    $("taxCmp").innerHTML = `
+      <div class="cmp-row">
+        <div class="cmp-top">
+          <span class="cmp-name">2027년 (2.2%)</span>
+          <span class="cmp-val ok">${won(main27)}</span>
+        </div>
+        <div class="bar-track"><div class="bar-fill ok" style="width:${(main27 / maxV) * 100}%"></div></div>
+        <div class="cmp-sub"><span>세금 공제 ${won(tax27)}</span><span>${isGross ? "세전 " + won(gross27) : "실수령 " + won(net27)}</span></div>
+      </div>
+      <div class="cmp-row">
+        <div class="cmp-top">
+          <span class="cmp-name">2026년 · 예외 업종 (3.3%)</span>
+          <span class="cmp-val">${won(main26)}</span>
+        </div>
+        <div class="bar-track"><div class="bar-fill muted" style="width:${(main26 / maxV) * 100}%"></div></div>
+        <div class="cmp-sub"><span>세금 공제 ${won(tax26)}</span><span>${isGross ? "세전 " + won(gross26) : "실수령 " + won(net26)}</span></div>
+      </div>`;
+  }
+
+  function calcJuhu() {
+    const hourly = Math.max(0, parseFloat($("hourly").value) || 0);
+    const days = Math.min(7, Math.max(0, parseFloat($("daysPerWeek").value) || 0));
+    const hours = Math.min(12, Math.max(0, parseFloat($("hoursPerDay").value) || 0));
+    const okAttend = $("attendedAll").checked;
+
+    const weekH = days * hours;
+    const belowMin = hourly > 0 && hourly < MIN_WAGE_2027;
+    const eligible = weekH >= 15 && okAttend;
+    const juhuH = eligible ? Math.min(8, (weekH / 40) * 8) : 0;
+
+    const weekBase = weekH * hourly;
+    const weekJuhu = juhuH * hourly;
+    const weekTotal = weekBase + weekJuhu;
+    const monthBase = weekBase * WEEKS_PER_MONTH;
+    const monthJuhu = weekJuhu * WEEKS_PER_MONTH;
+    const monthTotal = weekTotal * WEEKS_PER_MONTH;
+    const monthNet22 = monthTotal - Math.floor(monthTotal * 0.02) - Math.floor(monthTotal * 0.002);
+
+    const badge = $("juhuBadge");
+    if (belowMin) { badge.className = "badge bad"; badge.textContent = "최저임금 미달"; }
+    else if (eligible) { badge.className = "badge ok"; badge.textContent = "주휴 대상"; }
+    else { badge.className = "badge warn"; badge.textContent = weekH < 15 ? "주 15시간 미만" : "결근 시 미발생"; }
+
+    $("juhuMonthVal").innerHTML = `${Math.round(monthTotal).toLocaleString("ko-KR")}<span class="unit">원</span>`;
+    $("juhuWeekH").textContent = weekH.toFixed(weekH % 1 ? 1 : 0) + "시간";
+    $("juhuWeekPay").textContent = won(weekJuhu);
+    $("juhuNet22").textContent = won(monthNet22);
+
+    const maxW = Math.max(1, monthTotal);
+    $("juhuBreakdown").innerHTML = `
+      <div class="cmp-row">
+        <div class="cmp-top"><span class="cmp-name">월 기본급</span><span class="cmp-val">${won(monthBase)}</span></div>
+        <div class="bar-track"><div class="bar-fill muted" style="width:${(monthBase / maxW) * 100}%"></div></div>
+        <div class="cmp-sub"><span>주급 ${won(weekBase)}</span><span>${weekH}h × ${won(hourly)}</span></div>
+      </div>
+      <div class="cmp-row">
+        <div class="cmp-top"><span class="cmp-name">월 주휴수당</span><span class="cmp-val ${eligible ? "ok" : "warn"}">${won(monthJuhu)}</span></div>
+        <div class="bar-track"><div class="bar-fill ok" style="width:${(monthJuhu / maxW) * 100}%"></div></div>
+        <div class="cmp-sub"><span>주 ${won(weekJuhu)} (${juhuH.toFixed(1)}h분)</span><span>${eligible ? "지급 대상" : "미발생"}</span></div>
+      </div>`;
+
+    $("juhuNote").textContent = belowMin
+      ? `2027년 법정 최저시급은 10,700원이에요. 현재 입력 시급(${won(hourly)})은 기준보다 ${won(MIN_WAGE_2027 - hourly)} 부족해요.`
+      : "주 15시간 이상·개근 시 주휴수당이 발생해요 (5인 미만 사업장도 동일). 연장·야간·휴일 가산수당 및 4대보험은 별도예요.";
+  }
+
+  $("tabTax").addEventListener("click", () => { tab = "tax"; set("tab", tab); applyTab(); calcTax(); });
+  $("tabJuhu").addEventListener("click", () => { tab = "juhu"; set("tab", tab); applyTab(); calcJuhu(); });
+  $("dirGross").addEventListener("click", () => { dir = "gross"; set("dir", dir); applyDir(); calcTax(); });
+  $("dirNet").addEventListener("click", () => { dir = "net"; set("dir", dir); applyDir(); calcTax(); });
+
+  $("taxAmount").addEventListener("input", () => { set("taxAmount", $("taxAmount").value); calcTax(); });
+  ["hourly", "daysPerWeek", "hoursPerDay"].forEach((k) => {
+    $(k).addEventListener("input", () => { set(k, $(k).value); calcJuhu(); });
+  });
+  $("attendedAll").addEventListener("change", () => { set("attendedAll", $("attendedAll").checked); calcJuhu(); });
+
+  applyTab();
+  applyDir();
+  calcTax();
+  calcJuhu();
+})();
+</script>
+</body>
+</html>

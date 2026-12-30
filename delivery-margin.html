@@ -1,0 +1,1126 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>배달앱 순이익·판매가 역산기 (배민·쿠팡이츠·요기요 수수료) | 시트공방스튜디오</title>
+<meta name="description" content="배달의민족·쿠팡이츠·요기요 수수료와 배달비·포장비·광고비를 빼고 메뉴 한 개에 실제로 남는 순이익과 목표 마진을 위한 최소 판매가를 바로 계산하세요. 무료, 설치 없음. 입력값은 내 기기에만 저장됩니다.">
+<!-- canonical·og:url·og:image는 배포 주소(https://kokoyoso0920.github.io) 기준입니다. 도메인을 바꾸면 이 주소와 sitemap.xml, robots.txt도 함께 바꾸세요. -->
+<link rel="canonical" href="https://kokoyoso0920.github.io/delivery-margin.html">
+<meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="시트공방스튜디오">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="배달앱 순이익·판매가 역산기 (배민·쿠팡이츠·요기요 수수료) | 시트공방스튜디오">
+<meta property="og:description" content="배달의민족·쿠팡이츠·요기요 수수료와 배달비·포장비·광고비를 빼고 메뉴 한 개에 실제로 남는 순이익과 목표 마진을 위한 최소 판매가를 바로 계산하세요. 무료, 설치 없음. 입력값은 내 기기에만 저장됩니다.">
+<meta property="og:url" content="https://kokoyoso0920.github.io/delivery-margin.html">
+<meta property="og:image" content="https://kokoyoso0920.github.io/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- ▼ 네이버 서치어드바이저 소유확인: 배포 후 네이버가 준 meta 태그를 이 줄 아래에 추가하세요 -->
+<!-- ▼ Google Search Console 소유확인(URL 접두어 방식): 배포 후 Google이 준 meta 태그를 이 줄 아래에 추가하세요 -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314181F'/%3E%3Crect x='6' y='6' width='8' height='8' rx='2' fill='%234BD08B'/%3E%3Crect x='18' y='6' width='8' height='8' rx='2' fill='%232A7A55'/%3E%3Crect x='6' y='18' width='8' height='8' rx='2' fill='%232A7A55'/%3E%3Crect x='18' y='18' width='8' height='8' rx='2' fill='%234BD08B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "배달앱 순이익·판매가 역산기",
+  "url": "https://kokoyoso0920.github.io/delivery-margin.html",
+  "description": "배달의민족·쿠팡이츠·요기요 수수료와 배달비·포장비·광고비를 빼고 메뉴 한 개에 실제로 남는 순이익과 목표 마진을 위한 최소 판매가를 바로 계산하세요. 무료, 설치 없음. 입력값은 내 기기에만 저장됩니다.",
+  "applicationCategory": "BusinessApplication",
+  "applicationSubCategory": "계산기",
+  "operatingSystem": "웹 브라우저 (Windows, macOS, Android, iOS)",
+  "browserRequirements": "JavaScript를 지원하는 최신 웹 브라우저",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "시트공방스튜디오",
+    "url": "https://kokoyoso0920.github.io/"
+  },
+  "featureList": [
+    "배민·쿠팡이츠·요기요·홀·포장 채널별 순이익 비교",
+    "목표 마진율 기준 최소 판매가 역산(100원 올림)",
+    "수수료율·배달비·광고비 직접 수정",
+    "100개 판매·하루 30개 30일 시뮬레이션",
+    "입력값 브라우저 로컬 저장"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "수수료율은 어떤 값으로 넣어야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "기본값은 상생요금제 대표값(배민·쿠팡이츠 6.8%, 요기요 7.8%, 홀·포장 1.5%)을 참고한 편의값이에요. 실제로는 계약한 요금제와 카드 수수료에 따라 다르니 '채널별 수수료율 수정'을 열어 정산서에 찍힌 비율로 바꿔 주세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "배달비 사장님 부담은 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "주문 1건을 배달할 때 가게가 부담하는 배달 비용이에요. 고객이 낸 배달팁으로 충분히 충당되지 않아 매장이 보태는 금액을 정산서에서 확인해 넣으세요. 부담이 없다면 0원으로 두면 돼요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "판매가 역산은 어떻게 계산되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "식자재·포장·배달비·광고비를 모두 빼고 목표 마진율을 남기려면 얼마를 받아야 하는지 거꾸로 계산해요. 공식은 '(원가 + 부담) ÷ (1 − 수수료율 − 목표 마진율)'이고 100원 단위로 올림해요. 목표 마진율이 수수료율과 합쳐 100%에 가까우면 계산할 수 없다고 표시돼요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "부가세·임대료·인건비도 반영되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 이 계산기는 주문 1건당 변동비(식자재·포장·배달비·광고·쿠폰·수수료)만 반영해요. 임대료·인건비·공과금·부가세까지 포함한 매장 전체 월 손익은 크몽 '2호 음식점 손익계산서 엑셀'에서 다룰 수 있어요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "실제 정산 금액과 조금 다른데 왜인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "수수료 외에 쿠폰·멤버십 분담, 광고비, 정산 주기, 부가세 처리 방식에 따라 실제 입금액이 달라질 수 있어요. 이 계산기는 메뉴 가격을 정할 때 빠르게 감을 잡기 위한 참고용 도구예요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "입력한 값은 서버로 전송되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 모든 계산은 브라우저 안에서만 이뤄지고, 입력값은 이 기기의 브라우저 저장소(localStorage)에만 남아 다음 방문 때 이어서 쓸 수 있어요. 자세한 내용은 개인정보처리방침을 확인해 주세요."
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --ground: #F6F7F9;
+    --card: #FFFFFF;
+    --fill: #F2F3F5;
+    --text: #111214;
+    --quiet: #646971;
+    --faint: #989FA8;
+    --key: #111214;
+    --on-key: #FFFFFF;
+    --red: #D9383A;
+    --red-bg: #FDECEC;
+    --amber: #B76E00;
+    --amber-bg: #FFF5E0;
+    --green: #147A4B;
+    --green-bg: #E8F6EE;
+    --track: #E6E8EC;
+    --r-card: 20px;
+    --r-part: 12px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #101114;
+      --card: #1A1C21;
+      --fill: rgb(255 255 255 / .08);
+      --text: #F4F5F7;
+      --quiet: #B0B5C0;
+      --faint: #79808C;
+      --key: #F4F5F7;
+      --on-key: #111214;
+      --red: #FF6B6D;
+      --red-bg: rgb(255 107 109 / .16);
+      --amber: #F5B841;
+      --amber-bg: rgb(245 184 65 / .16);
+      --green: #4BD08B;
+      --green-bg: rgb(75 208 139 / .16);
+      --track: rgb(255 255 255 / .12);
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--ground);
+    color: var(--text);
+    font-family: "Pretendard Variable", Pretendard, system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    font-variant-numeric: tabular-nums;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-tap-highlight-color: transparent;
+    padding: 16px 16px calc(32px + env(safe-area-inset-bottom));
+  }
+  .wrap {
+    max-width: 960px;
+    margin: 0 auto;
+    display: grid;
+    gap: 14px;
+  }
+  header {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 4px 2px 2px;
+  }
+  h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+    text-wrap: balance;
+  }
+  .sub {
+    margin: 0;
+    font-size: 13px;
+    color: var(--quiet);
+    line-height: 1.45;
+  }
+
+  /* Segmented mode toggle */
+  .seg {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--fill);
+    padding: 4px;
+    border-radius: 14px;
+    gap: 4px;
+  }
+  .seg button {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--quiet);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    min-height: 44px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 120ms ease-out, background 160ms ease-out, color 160ms ease-out;
+  }
+  .seg button[aria-pressed="true"] {
+    background: var(--card);
+    color: var(--text);
+    box-shadow: 0 2px 8px rgb(0 0 0 / .08);
+  }
+  .seg button:active { transform: scale(.97); }
+
+  /* Layout grid for wide screens */
+  .grid {
+    display: grid;
+    gap: 14px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  @media (min-width: 760px) {
+    .grid {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      align-items: start;
+    }
+  }
+  .col { display: grid; gap: 14px; min-width: 0; }
+
+  .card {
+    background: var(--card);
+    border-radius: var(--r-card);
+    padding: 18px;
+    display: grid;
+    gap: 14px;
+    min-width: 0;
+  }
+  .card-dark {
+    background: #14181F;
+    color: #FFFFFF;
+    border-radius: var(--r-card);
+    padding: 20px 18px;
+    display: grid;
+    gap: 12px;
+  }
+  .card-dark .quiet { color: rgb(255 255 255 / .72); }
+  .card-title {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .hero-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .hero-num {
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.08;
+  }
+  .hero-num .unit {
+    font-size: 20px;
+    font-weight: 600;
+    color: rgb(255 255 255 / .72);
+    margin-left: 2px;
+  }
+  .badge {
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .badge.ok { background: rgb(75 208 139 / .2); color: #7EEBB0; }
+  .badge.warn { background: rgb(245 184 65 / .22); color: #FFD16B; }
+  .badge.bad { background: rgb(255 107 109 / .22); color: #FF9EA0; }
+
+  .pill-row {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 2px;
+    scrollbar-width: none;
+    min-width: 0;
+  }
+  .pill-row::-webkit-scrollbar { display: none; }
+  .chip {
+    appearance: none;
+    border: 0;
+    background: var(--fill);
+    color: var(--text);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 0 14px;
+    min-height: 44px;
+    border-radius: 999px;
+    cursor: pointer;
+    white-space: nowrap;
+    flex: 0 0 auto;
+    transition: transform 120ms ease-out, background 150ms ease-out, color 150ms ease-out;
+  }
+  .chip[aria-pressed="true"] {
+    background: var(--key);
+    color: var(--on-key);
+  }
+  .chip:active { transform: scale(.96); }
+
+  .fields {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 10px;
+  }
+  .field {
+    display: grid;
+    gap: 6px;
+    min-width: 0;
+  }
+  .field.full { grid-column: 1 / -1; }
+  .field label {
+    font-size: 12px;
+    color: var(--quiet);
+    font-weight: 600;
+  }
+  .input-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+  .input-wrap input {
+    width: 100%;
+    appearance: none;
+    border: 0;
+    background: var(--fill);
+    color: var(--text);
+    font: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    min-height: 46px;
+    border-radius: var(--r-part);
+    padding: 0 34px 0 12px;
+    outline: none;
+    transition: box-shadow 120ms ease-out;
+  }
+  .input-wrap input.no-unit { padding-right: 12px; }
+  .input-wrap input:focus {
+    box-shadow: 0 0 0 2px var(--key);
+  }
+  .input-wrap .u {
+    position: absolute;
+    right: 12px;
+    font-size: 12px;
+    color: var(--quiet);
+    pointer-events: none;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .meta-tile {
+    background: rgb(255 255 255 / .09);
+    border-radius: 12px;
+    padding: 10px;
+    display: grid;
+    gap: 2px;
+  }
+  .meta-tile .k { font-size: 11px; color: rgb(255 255 255 / .68); }
+  .meta-tile .v { font-size: 14px; font-weight: 700; color: #FFFFFF; }
+
+  /* Channel comparison rows */
+  .ch-list { display: grid; gap: 12px; }
+  .ch-row { display: grid; gap: 6px; }
+  .ch-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .ch-name { font-size: 14px; font-weight: 700; }
+  .ch-fee { font-size: 12px; color: var(--quiet); margin-left: 4px; font-weight: 500; }
+  .ch-val { font-size: 15px; font-weight: 800; }
+  .ch-val.ok { color: var(--green); }
+  .ch-val.warn { color: var(--amber); }
+  .ch-val.bad { color: var(--red); }
+  .bar-track {
+    height: 8px;
+    border-radius: 999px;
+    background: var(--track);
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    transition: width 180ms ease-out;
+  }
+  .bar-fill.ok { background: var(--green); }
+  .bar-fill.warn { background: var(--amber); }
+  .bar-fill.bad { background: var(--red); }
+  .ch-sub {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--quiet);
+    gap: 8px;
+  }
+
+  /* Details toggle */
+  .toggle-btn {
+    appearance: none;
+    border: 0;
+    background: var(--fill);
+    color: var(--text);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    min-height: 44px;
+    border-radius: var(--r-part);
+    padding: 0 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: transform 120ms ease-out;
+  }
+  .toggle-btn:active { transform: scale(.98); }
+  .hidden { display: none !important; }
+
+  .sim-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 10px;
+  }
+  .sim-box {
+    background: var(--fill);
+    border-radius: var(--r-part);
+    padding: 12px;
+    display: grid;
+    gap: 4px;
+  }
+  .sim-box .k { font-size: 12px; color: var(--quiet); }
+  .sim-box .v { font-size: 17px; font-weight: 800; }
+
+  .cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    background: var(--key);
+    color: var(--on-key);
+    font-size: 14px;
+    font-weight: 700;
+    min-height: 48px;
+    border-radius: 14px;
+    padding: 0 16px;
+    text-align: center;
+    transition: transform 120ms ease-out;
+  }
+  .cta:active { transform: scale(.98); }
+  .note {
+    margin: 0;
+    font-size: 12px;
+    color: var(--quiet);
+    line-height: 1.5;
+  }
+  .sim-note { font-size: 12px; color: var(--quiet); }
+  /* ===== Shared site chrome & article (calc-hub) ===== */
+  :root { --brand: #147A4B; --brand-bg: #E8F6EE; }
+  @media (prefers-color-scheme: dark) {
+    :root { --brand: #4BD08B; --brand-bg: rgb(75 208 139 / .16); }
+  }
+  .site-nav {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 8px 14px; flex-wrap: wrap; padding: 2px 2px 4px;
+  }
+  .brand {
+    display: inline-flex; align-items: center; gap: 8px;
+    text-decoration: none; color: var(--text);
+    font-size: 15px; font-weight: 800; letter-spacing: -0.02em;
+  }
+  .brand-mark {
+    width: 26px; height: 26px; border-radius: 8px; flex: 0 0 auto;
+    background: var(--key); color: var(--on-key);
+    display: inline-grid; place-items: center;
+  }
+  .brand-mark svg { display: block; }
+  .site-links { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; }
+  .site-links a {
+    color: var(--quiet); text-decoration: none; font-size: 13px; font-weight: 600;
+    padding: 8px 0; line-height: 1.2;
+  }
+  .site-links a:hover { color: var(--text); }
+  .site-links a[aria-current="page"] {
+    color: var(--text); text-decoration: underline; text-underline-offset: 4px;
+    text-decoration-thickness: 2px;
+  }
+
+  main { display: grid; gap: 14px; min-width: 0; }
+  .article { display: grid; gap: 14px; min-width: 0; }
+  .section-card {
+    background: var(--card); border-radius: var(--r-card); padding: 20px 18px;
+    display: grid; gap: 12px; min-width: 0;
+  }
+  .section-card h2 {
+    margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em;
+    line-height: 1.32; text-wrap: balance;
+  }
+  .section-card h3 { margin: 8px 0 0; font-size: 15px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.45; }
+  .section-card p, .section-card li { margin: 0; font-size: 14px; line-height: 1.72; }
+  .section-card ul, .section-card ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+  .eyebrow { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .04em; color: var(--brand); }
+  .small { font-size: 12px !important; line-height: 1.6 !important; color: var(--quiet) !important; }
+  a.inline-link { color: var(--brand); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -2px; padding: 2px; }
+  table.data { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 460px; }
+  table.data th, table.data td {
+    text-align: right; padding: 9px 10px; border-bottom: 1px solid var(--track); white-space: nowrap;
+  }
+  table.data th:first-child, table.data td:first-child { text-align: left; }
+  table.data thead th { color: var(--quiet); font-weight: 600; font-size: 12px; }
+  table.data td strong { font-weight: 800; }
+  table.data tbody tr:last-child td { border-bottom: 0; }
+  details.faq { background: var(--fill); border-radius: var(--r-part); padding: 0 14px; }
+  details.faq summary {
+    cursor: pointer; list-style: none; padding: 13px 26px 13px 0;
+    font-size: 14px; font-weight: 700; line-height: 1.45; position: relative;
+  }
+  details.faq summary::-webkit-details-marker { display: none; }
+  details.faq summary::after {
+    content: "+"; position: absolute; right: 2px; top: 10px;
+    font-size: 19px; font-weight: 600; color: var(--quiet); line-height: 1.4;
+  }
+  details.faq[open] summary::after { content: "–"; }
+  details.faq .faq-a { padding: 0 0 14px; font-size: 14px; line-height: 1.72; color: var(--quiet); }
+  details.faq .faq-a p { margin: 0 0 8px; font-size: 14px; line-height: 1.72; }
+  details.faq .faq-a p:last-child { margin-bottom: 0; }
+  .cta-stack { display: grid; gap: 8px; }
+  .cta-alt { background: var(--fill) !important; color: var(--text) !important; }
+  .cta-row { display: grid; gap: 8px; grid-template-columns: 1fr; }
+  @media (min-width: 560px) { .cta-row { grid-template-columns: 1fr 1fr; } }
+  .site-footer { display: grid; gap: 8px; padding: 8px 4px 6px; font-size: 12px; line-height: 1.65; color: var(--quiet); }
+  .site-footer p { margin: 0; }
+  .site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .site-footer a { color: var(--quiet); text-decoration: underline; text-underline-offset: 2px; }
+  .ad-slot {
+    min-height: 90px; display: grid; place-items: center; border-radius: var(--r-part);
+    background: var(--fill); color: var(--quiet); font-size: 12px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="site-nav" aria-label="사이트 메뉴">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="5" height="5" rx="1.2" fill="currentColor"/><rect x="8" y="1" width="5" height="5" rx="1.2" fill="currentColor" opacity=".55"/><rect x="1" y="8" width="5" height="5" rx="1.2" fill="currentColor" opacity=".55"/><rect x="8" y="8" width="5" height="5" rx="1.2" fill="currentColor"/></svg></span>
+      시트공방스튜디오
+    </a>
+    <div class="site-links">
+      <a href="index.html">계산기 홈</a>
+      <a href="delivery-margin.html" aria-current="page">배달앱 계산기</a>
+      <a href="tax-juhu-2027.html">원천징수·주휴 계산기</a>
+      <a href="about.html">소개</a>
+    </div>
+  </nav>
+  <header>
+    <h1>배달앱 순이익·판매가 역산기</h1>
+    <p class="sub">배민·쿠팡이츠·요기요 수수료와 배달비를 빼고 진짜 남는 돈을 3초 만에 계산해요.</p>
+  </header>
+
+  <main>
+  <!--
+    [애드센스 광고 슬롯 자리 — 승인 후 사용]
+    승인 전에는 광고 스크립트를 전혀 넣지 않습니다. (가짜 AdSense ID 없음)
+    승인 후: ① 이 페이지의 head에 AdSense 계정에서 발급받은 실제 스크립트를 추가하고
+             ② AdSense '광고 단위'에서 만든 광고 코드를 이 주석 대신 붙여넣으세요.
+    준비된 스타일: 광고를 감쌀 박스에 class="ad-slot" 을 주면 됩니다.
+  -->
+
+
+  <div class="seg" role="group" aria-label="계산 모드">
+    <button type="button" id="modeProfit" aria-pressed="true">순이익 계산</button>
+    <button type="button" id="modePrice" aria-pressed="false">판매가 역산</button>
+  </div>
+
+  <div class="grid">
+    <!-- Left: Inputs -->
+    <div class="col">
+      <section class="card">
+        <div class="card-title">
+          <span>대표 메뉴 불러오기</span>
+          <span class="sub">탭하면 바로 적용</span>
+        </div>
+        <div class="pill-row" id="presets"></div>
+
+        <div class="fields">
+          <div class="field full">
+            <label for="menuName">메뉴명</label>
+            <div class="input-wrap">
+              <input id="menuName" class="no-unit" type="text" placeholder="예: 등심돈가스">
+            </div>
+          </div>
+
+          <div class="field" id="priceFieldWrap">
+            <label for="sellPrice">판매가</label>
+            <div class="input-wrap">
+              <input id="sellPrice" type="number" inputmode="numeric" min="0" step="100">
+              <span class="u">원</span>
+            </div>
+          </div>
+
+          <div class="field hidden" id="targetFieldWrap">
+            <label for="targetMargin">목표 마진율</label>
+            <div class="input-wrap">
+              <input id="targetMargin" type="number" inputmode="decimal" min="0" max="80" step="1">
+              <span class="u">%</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="foodCost">식자재 원가</label>
+            <div class="input-wrap">
+              <input id="foodCost" type="number" inputmode="numeric" min="0" step="100">
+              <span class="u">원</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="packCost">포장·부자재비</label>
+            <div class="input-wrap">
+              <input id="packCost" type="number" inputmode="numeric" min="0" step="100">
+              <span class="u">원</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="deliveryFee">배달비 사장님 부담</label>
+            <div class="input-wrap">
+              <input id="deliveryFee" type="number" inputmode="numeric" min="0" step="100">
+              <span class="u">원</span>
+            </div>
+          </div>
+
+          <div class="field full">
+            <label for="promoCost">광고·쿠폰 부담 (건당 평균, 선택)</label>
+            <div class="input-wrap">
+              <input id="promoCost" type="number" inputmode="numeric" min="0" step="100">
+              <span class="u">원</span>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="toggle-btn" id="toggleFees" aria-expanded="false">
+          <span>채널별 수수료율 수정 (기본: 상생요금제 대표값)</span>
+          <span id="toggleFeesLabel">펼치기</span>
+        </button>
+
+        <div class="fields hidden" id="feeBox">
+          <div class="field">
+            <label for="feeHall">홀 (카드 등)</label>
+            <div class="input-wrap"><input id="feeHall" type="number" inputmode="decimal" step="0.1"><span class="u">%</span></div>
+          </div>
+          <div class="field">
+            <label for="feePack">포장</label>
+            <div class="input-wrap"><input id="feePack" type="number" inputmode="decimal" step="0.1"><span class="u">%</span></div>
+          </div>
+          <div class="field">
+            <label for="feeBaemin">배달의민족</label>
+            <div class="input-wrap"><input id="feeBaemin" type="number" inputmode="decimal" step="0.1"><span class="u">%</span></div>
+          </div>
+          <div class="field">
+            <label for="feeCoupang">쿠팡이츠</label>
+            <div class="input-wrap"><input id="feeCoupang" type="number" inputmode="decimal" step="0.1"><span class="u">%</span></div>
+          </div>
+          <div class="field full">
+            <label for="feeYogiyo">요기요</label>
+            <div class="input-wrap"><input id="feeYogiyo" type="number" inputmode="decimal" step="0.1"><span class="u">%</span></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Right: Results -->
+    <div class="col">
+      <section class="card-dark" aria-live="polite">
+        <div class="hero-row">
+          <span class="quiet" id="heroLabel" style="font-size:13px;font-weight:600;">배달 최저 순이익 (개당)</span>
+          <span class="badge ok" id="heroBadge">양호</span>
+        </div>
+        <div class="hero-num" id="heroVal">0<span class="unit">원</span></div>
+        <div class="meta-grid">
+          <div class="meta-tile">
+            <span class="k" id="meta1K">총 원가+부담</span>
+            <span class="v" id="meta1V">0원</span>
+          </div>
+          <div class="meta-tile">
+            <span class="k" id="meta2K">배달 마진율</span>
+            <span class="v" id="meta2V">0%</span>
+          </div>
+          <div class="meta-tile">
+            <span class="k" id="meta3K">홀 순이익</span>
+            <span class="v" id="meta3V">0원</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-title">
+          <span id="listTitle">채널별 실제 순이익 비교</span>
+          <span class="sub" id="listSub">판매가 기준</span>
+        </div>
+        <div class="ch-list" id="channelList"></div>
+      </section>
+
+      <section class="card" id="simCard">
+        <div class="card-title">
+          <span>판매량 시뮬레이션</span>
+          <span class="sub">배달 최저 채널 기준</span>
+        </div>
+        <div class="sim-grid">
+          <div class="sim-box">
+            <span class="k">100개 판매 시</span>
+            <span class="v" id="sim100">0원</span>
+          </div>
+          <div class="sim-box">
+            <span class="k">하루 30개 × 30일 (월)</span>
+            <span class="v" id="simMonth">0원</span>
+          </div>
+        </div>
+        <div class="sim-note">※ 임대료·인건비·공과금·부가세 차감 전 변동비 기준 순이익이에요.</div>
+      </section>
+
+      <section class="card">
+        <p class="note">
+          수수료 기본값은 상생요금제 대표값 참고치이며 실제 정산서와 다를 수 있어요.
+          매장 전체 월간 손익(임대료·인건비·부가세 포함)이 필요할 때 쓰기 좋은 2호 엑셀 키트도 있어요.
+        </p>
+        <div class="cta-stack">
+          <a class="cta" href="https://kmong.com/gig/984776" target="_blank" rel="noopener">2호 음식점 손익계산서 엑셀 보기 (크몽)</a>
+          <a class="cta cta-alt" href="https://kmong.com/gig/985174" target="_blank" rel="noopener">3호 매장 근태·급여 엑셀 보기 (크몽)</a>
+        </div>
+        <p class="note"><a class="inline-link" href="index.html">← 무료 계산기 홈으로</a></p>
+      </section>
+    </div>
+  </div>
+
+  <!--
+    [애드센스 광고 슬롯 자리 — 승인 후 사용]
+    승인 전에는 광고 스크립트를 전혀 넣지 않습니다. (가짜 AdSense ID 없음)
+    승인 후: ① 이 페이지의 head에 AdSense 계정에서 발급받은 실제 스크립트를 추가하고
+             ② AdSense '광고 단위'에서 만든 광고 코드를 이 주석 대신 붙여넣으세요.
+    준비된 스타일: 광고를 감쌀 박스에 class="ad-slot" 을 주면 됩니다.
+  -->
+
+  <div class="article">
+    <section class="section-card" id="guide">
+      <p class="eyebrow">사용 가이드</p>
+      <h2>배달앱 순이익 계산기, 이렇게 쓰세요</h2>
+      <ol>
+        <li><strong>메뉴 불러오기 또는 직접 입력</strong> — 대표 메뉴 칩(등심돈가스·김치찌개 정식·아메리카노 세트)을 누르면 예시 값이 채워져요. 내 메뉴로 계산하려면 메뉴명·판매가·식자재 원가를 바꿔 입력하세요.</li>
+        <li><strong>한 건에 드는 비용 입력</strong> — 포장·부자재비, 배달비 사장님 부담, 광고·쿠폰 부담(건당 평균)을 정산서에 찍힌 금액 기준으로 적어요. 해당 없는 항목은 0원이어도 돼요.</li>
+        <li><strong>수수료율 확인</strong> — '채널별 수수료율 수정'을 열어 실제 계약 요금제의 수수료율로 바꿔 주세요. 기본값은 상생요금제 대표값 참고치예요.</li>
+        <li><strong>결과 읽기</strong> — 검은 결과 카드에 배달 채널 중 가장 적게 남는 순이익(최저 순이익)과 마진율이 나와요. 아래 '채널별 실제 순이익 비교'에서 홀·포장·배달의민족·쿠팡이츠·요기요를 한 줄씩 비교할 수 있어요.</li>
+        <li><strong>판매가 역산</strong> — '판매가 역산' 탭에서 목표 마진율(%)을 넣으면 채널별 최소 판매가를 100원 단위로 올림해 알려줘요.</li>
+      </ol>
+      <p class="small">입력한 값은 이 브라우저(localStorage)에 자동 저장되어 다음 방문 때 그대로 이어집니다. 서버로 전송되지 않아요.</p>
+    </section>
+
+    <section class="section-card" id="how">
+      <p class="eyebrow">계산 원리</p>
+      <h2>순이익과 판매가는 이렇게 계산돼요</h2>
+      <h3>1) 순이익 계산</h3>
+      <p>주문 1건의 순이익은 <strong>판매가 − 식자재 원가 − 포장·부자재비 − 배달비(사장님 부담) − 광고·쿠폰 부담 − (판매가 × 수수료율)</strong>이에요. 홀 주문에는 포장비·배달비·광고비가 빠지고, 포장 주문에는 배달비·광고비가 빠지는 식으로 채널마다 반영 항목이 달라요.</p>
+      <h3>2) 판매가 역산</h3>
+      <p>목표 마진율을 남기려면 받아야 할 최소 판매가는 <strong>원가·부담 합계 ÷ (1 − 수수료율 − 목표 마진율)</strong>이에요. 계산 결과는 실제 가격처럼 보이도록 100원 단위로 올려요. 목표 마진율이 너무 높아 수수료율과 합쳐 100%에 가까워지면 계산할 수 없다고 표시돼요.</p>
+      <h3>3) 예시로 보면 (기본값 기준)</h3>
+      <p>메뉴 '등심돈가스' 판매가 13,000원 · 식자재 원가 4,100원 · 포장·부자재 700원 · 배달비 사장님 부담 3,000원 · 광고·쿠폰 부담 500원을 기본 수수료율에 넣으면 다음과 같아요.</p>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th scope="col">채널</th><th scope="col">수수료율</th><th scope="col">총 원가·부담</th><th scope="col">순이익</th><th scope="col">마진율</th></tr></thead>
+          <tbody>
+            <tr><td>홀</td><td>1.5%</td><td>4,295원</td><td><strong>8,705원</strong></td><td>67.0%</td></tr>
+            <tr><td>포장</td><td>1.5%</td><td>4,995원</td><td><strong>8,005원</strong></td><td>61.6%</td></tr>
+            <tr><td>배달의민족</td><td>6.8%</td><td>9,184원</td><td><strong>3,816원</strong></td><td>29.4%</td></tr>
+            <tr><td>쿠팡이츠</td><td>6.8%</td><td>9,184원</td><td><strong>3,816원</strong></td><td>29.4%</td></tr>
+            <tr><td>요기요</td><td>7.8%</td><td>9,314원</td><td><strong>3,686원</strong></td><td>28.4%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">※ 위 표는 기본값 예시예요. 실제 수수료율과 부담액을 넣으면 결과가 달라집니다.</p>
+      <h3>4) 배달앱 수수료·부담 구조 한눈에 보기</h3>
+      <ul>
+        <li><strong>중개 수수료</strong> — 판매가에 수수료율을 곱해 떼는 금액이에요. 배달앱 요금제와 가게 규모에 따라 달라요.</li>
+        <li><strong>배달비(사장님 부담)</strong> — 고객이 낸 배달팁으로 다 충당되지 않아 가게가 보태는 금액이에요. 정산서에서 실제 부담액을 확인해 넣으세요.</li>
+        <li><strong>광고·쿠폰 부담</strong> — 깃발·배너 광고, 할인 쿠폰, 멤버십 할인 등으로 건당 평균 가게가 부담하는 금액이에요.</li>
+        <li><strong>포장·부자재비</strong> — 용기, 봉투, 수저·소스 등 배달·포장 주문마다 드는 비용이에요.</li>
+      </ul>
+      <p class="small">수수료율 기본값(홀·포장 1.5%, 배민·쿠팡이츠 6.8%, 요기요 7.8%)은 상생요금제 대표값을 참고한 편의값이며, 실제 계약 내용·부가세 처리 방식에 따라 정산 금액은 달라질 수 있어요.</p>
+    </section>
+
+    <section class="section-card" id="faq">
+      <p class="eyebrow">FAQ</p>
+      <h2>자주 묻는 질문</h2>
+      <details class="faq"><summary>수수료율은 어떤 값으로 넣어야 하나요?</summary><div class="faq-a"><p>기본값은 상생요금제 대표값(배민·쿠팡이츠 6.8%, 요기요 7.8%, 홀·포장 1.5%)을 참고한 편의값이에요. 실제로는 계약한 요금제와 카드 수수료에 따라 다르니 '채널별 수수료율 수정'을 열어 정산서에 찍힌 비율로 바꿔 주세요.</p></div></details>
+      <details class="faq"><summary>배달비 사장님 부담은 무엇인가요?</summary><div class="faq-a"><p>주문 1건을 배달할 때 가게가 부담하는 배달 비용이에요. 고객이 낸 배달팁으로 충분히 충당되지 않아 매장이 보태는 금액을 정산서에서 확인해 넣으세요. 부담이 없다면 0원으로 두면 돼요.</p></div></details>
+      <details class="faq"><summary>판매가 역산은 어떻게 계산되나요?</summary><div class="faq-a"><p>식자재·포장·배달비·광고비를 모두 빼고 목표 마진율을 남기려면 얼마를 받아야 하는지 거꾸로 계산해요. 공식은 '(원가 + 부담) ÷ (1 − 수수료율 − 목표 마진율)'이고 100원 단위로 올림해요. 목표 마진율이 수수료율과 합쳐 100%에 가까우면 계산할 수 없다고 표시돼요.</p></div></details>
+      <details class="faq"><summary>부가세·임대료·인건비도 반영되나요?</summary><div class="faq-a"><p>아니요. 이 계산기는 주문 1건당 변동비(식자재·포장·배달비·광고·쿠폰·수수료)만 반영해요. 임대료·인건비·공과금·부가세까지 포함한 매장 전체 월 손익은 크몽 '2호 음식점 손익계산서 엑셀'에서 다룰 수 있어요.</p></div></details>
+      <details class="faq"><summary>실제 정산 금액과 조금 다른데 왜인가요?</summary><div class="faq-a"><p>수수료 외에 쿠폰·멤버십 분담, 광고비, 정산 주기, 부가세 처리 방식에 따라 실제 입금액이 달라질 수 있어요. 이 계산기는 메뉴 가격을 정할 때 빠르게 감을 잡기 위한 참고용 도구예요.</p></div></details>
+      <details class="faq"><summary>입력한 값은 서버로 전송되나요?</summary><div class="faq-a"><p>아니요. 모든 계산은 브라우저 안에서만 이뤄지고, 입력값은 이 기기의 브라우저 저장소(localStorage)에만 남아 다음 방문 때 이어서 쓸 수 있어요. 자세한 내용은 <a class="inline-link" href="privacy.html">개인정보처리방침</a>을 확인해 주세요.</p></div></details>
+    </section>
+
+    <section class="section-card" id="related">
+      <p class="eyebrow">함께 쓰면 좋은 엑셀</p>
+      <h2>매장 전체 손익과 직원 급여까지 이어서 관리하기</h2>
+      <p>메뉴별 순이익을 확인했다면, 다음 단계는 매달 반복되는 정산이에요. 크몽 '시트공방스튜디오'의 엑셀 키트로 정리해 보세요.</p>
+      <div class="cta-row">
+        <a class="cta" href="https://kmong.com/gig/984776" target="_blank" rel="noopener">2호 음식점 손익계산서 엑셀 보기 (크몽)</a>
+        <a class="cta cta-alt" href="https://kmong.com/gig/985174" target="_blank" rel="noopener">3호 매장 근태·급여 엑셀 보기 (크몽)</a>
+      </div>
+      <p class="small">다른 계산기: <a class="inline-link" href="tax-juhu-2027.html">2027 원천징수 2.2%·주휴수당 계산기 →</a> · <a class="inline-link" href="index.html">전체 계산기 및 엑셀 상품 모아보기 →</a></p>
+    </section>
+  </div>
+  </main>
+
+  <footer class="site-footer">
+    <nav aria-label="바닥글 메뉴">
+      <a href="index.html">계산기 홈</a>
+      <a href="delivery-margin.html">배달앱 순이익 계산기</a>
+      <a href="tax-juhu-2027.html">2027 원천징수·주휴수당 계산기</a>
+      <a href="about.html">사이트 소개</a>
+      <a href="privacy.html">개인정보처리방침</a>
+    </nav>
+    <p>이 사이트의 계산 결과와 글은 일반적인 참고 정보이며 세무·노무·법률 자문이 아닙니다. 세율·수수료율·최저임금 등은 법령과 계약에 따라 달라질 수 있으니 공식 기관과 정산서를 확인해 주세요.</p>
+    <p>© 2026 시트공방스튜디오 · 무료 계산기 2종</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  const PRESETS = [
+    { id: "pork", name: "등심돈가스", price: 13000, food: 4100, pack: 700, delivery: 3000, promo: 500, target: 25 },
+    { id: "kimchi", name: "김치찌개 정식", price: 11000, food: 3400, pack: 600, delivery: 3000, promo: 400, target: 25 },
+    { id: "coffee", name: "아메리카노 세트", price: 9500, food: 2100, pack: 500, delivery: 3000, promo: 300, target: 30 }
+  ];
+
+  const KEYS = {
+    mode: "dmc_mode",
+    preset: "dmc_preset",
+    menuName: "dmc_menuName",
+    sellPrice: "dmc_sellPrice",
+    targetMargin: "dmc_targetMargin",
+    foodCost: "dmc_foodCost",
+    packCost: "dmc_packCost",
+    deliveryFee: "dmc_deliveryFee",
+    promoCost: "dmc_promoCost",
+    feeHall: "dmc_feeHall",
+    feePack: "dmc_feePack",
+    feeBaemin: "dmc_feeBaemin",
+    feeCoupang: "dmc_feeCoupang",
+    feeYogiyo: "dmc_feeYogiyo"
+  };
+
+  const DEFAULTS = {
+    mode: "profit",
+    preset: "pork",
+    menuName: "등심돈가스",
+    sellPrice: 13000,
+    targetMargin: 25,
+    foodCost: 4100,
+    packCost: 700,
+    deliveryFee: 3000,
+    promoCost: 500,
+    feeHall: 1.5,
+    feePack: 1.5,
+    feeBaemin: 6.8,
+    feeCoupang: 6.8,
+    feeYogiyo: 7.8
+  };
+
+  const $ = (id) => document.getElementById(id);
+  const won = (n) => Math.round(n).toLocaleString("ko-KR") + "원";
+  const roundUp100 = (n) => Math.ceil(n / 100) * 100;
+
+  function loadVal(k) {
+    try {
+      const v = localStorage.getItem(KEYS[k]);
+      return v === null ? DEFAULTS[k] : v;
+    } catch (_) {
+      return DEFAULTS[k];
+    }
+  }
+  function saveVal(k, v) {
+    try { localStorage.setItem(KEYS[k], String(v)); } catch (_) {}
+  }
+
+  let mode = loadVal("mode") === "price" ? "price" : "profit";
+  let activePreset = loadVal("preset");
+
+  // Hydrate inputs
+  ["menuName", "sellPrice", "targetMargin", "foodCost", "packCost", "deliveryFee", "promoCost",
+   "feeHall", "feePack", "feeBaemin", "feeCoupang", "feeYogiyo"].forEach((k) => {
+    $(k).value = loadVal(k);
+  });
+
+  // Render presets
+  function renderPresets() {
+    const box = $("presets");
+    box.innerHTML = "";
+    PRESETS.forEach((p) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip";
+      btn.textContent = p.name;
+      btn.setAttribute("aria-pressed", String(activePreset === p.id));
+      btn.addEventListener("click", () => {
+        activePreset = p.id;
+        $("menuName").value = p.name;
+        $("sellPrice").value = p.price;
+        $("foodCost").value = p.food;
+        $("packCost").value = p.pack;
+        $("deliveryFee").value = p.delivery;
+        $("promoCost").value = p.promo;
+        $("targetMargin").value = p.target;
+        saveVal("preset", p.id);
+        saveVal("menuName", p.name);
+        saveVal("sellPrice", p.price);
+        saveVal("foodCost", p.food);
+        saveVal("packCost", p.pack);
+        saveVal("deliveryFee", p.delivery);
+        saveVal("promoCost", p.promo);
+        saveVal("targetMargin", p.target);
+        renderPresets();
+        calc();
+      });
+      box.appendChild(btn);
+    });
+  }
+
+  function applyModeUI() {
+    const isProfit = mode === "profit";
+    $("modeProfit").setAttribute("aria-pressed", String(isProfit));
+    $("modePrice").setAttribute("aria-pressed", String(!isProfit));
+    $("priceFieldWrap").classList.toggle("hidden", !isProfit);
+    $("targetFieldWrap").classList.toggle("hidden", isProfit);
+    $("simCard").classList.toggle("hidden", !isProfit);
+  }
+
+  function statusOf(marginPct) {
+    if (marginPct < 0) return { cls: "bad", label: "적자 주의" };
+    if (marginPct < 20) return { cls: "warn", label: "박리" };
+    return { cls: "ok", label: "양호" };
+  }
+
+  function num(id) {
+    const n = parseFloat($(id).value);
+    return Number.isFinite(n) && n >= 0 ? n : 0;
+  }
+
+  function calc() {
+    const price = num("sellPrice");
+    const target = Math.min(80, Math.max(0, num("targetMargin")));
+    const food = num("foodCost");
+    const pack = num("packCost");
+    const deliv = num("deliveryFee");
+    const promo = num("promoCost");
+
+    const channels = [
+      { id: "hall", name: "홀", fee: num("feeHall"), isDelivery: false, usePack: false },
+      { id: "pack", name: "포장", fee: num("feePack"), isDelivery: false, usePack: true },
+      { id: "baemin", name: "배달의민족", fee: num("feeBaemin"), isDelivery: true, usePack: true },
+      { id: "coupang", name: "쿠팡이츠", fee: num("feeCoupang"), isDelivery: true, usePack: true },
+      { id: "yogiyo", name: "요기요", fee: num("feeYogiyo"), isDelivery: true, usePack: true }
+    ];
+
+    const list = $("channelList");
+    list.innerHTML = "";
+
+    if (mode === "profit") {
+      const results = channels.map((c) => {
+        const feeWon = price * (c.fee / 100);
+        const packWon = c.usePack ? pack : 0;
+        const delivWon = c.isDelivery ? deliv : 0;
+        const promoWon = c.isDelivery ? promo : 0;
+        const totalCost = food + packWon + delivWon + promoWon + feeWon;
+        const profit = price - totalCost;
+        const margin = price > 0 ? (profit / price) * 100 : 0;
+        return { ...c, feeWon, packWon, delivWon, promoWon, totalCost, profit, margin };
+      });
+
+      const delivOnly = results.filter((r) => r.isDelivery);
+      const worst = delivOnly.reduce((a, b) => (a.profit <= b.profit ? a : b));
+      const hall = results[0];
+      const st = statusOf(worst.margin);
+
+      $("heroLabel").textContent = `배달 최저 순이익 (${worst.name})`;
+      $("heroBadge").className = "badge " + st.cls;
+      $("heroBadge").textContent = st.label;
+      $("heroVal").innerHTML = `${Math.round(worst.profit).toLocaleString("ko-KR")}<span class="unit">원</span>`;
+      $("meta1K").textContent = "총 원가·부담";
+      $("meta1V").textContent = won(worst.totalCost);
+      $("meta2K").textContent = "배달 마진율";
+      $("meta2V").textContent = worst.margin.toFixed(1) + "%";
+      $("meta3K").textContent = "홀 순이익";
+      $("meta3V").textContent = won(hall.profit);
+
+      $("listTitle").textContent = "채널별 실제 순이익 비교";
+      $("listSub").textContent = `판매가 ${won(price)} 기준`;
+
+      const maxAbs = Math.max(1, ...results.map((r) => Math.abs(r.profit)));
+      results.forEach((r) => {
+        const rst = statusOf(r.margin);
+        const w = Math.max(4, Math.min(100, (Math.max(0, r.profit) / maxAbs) * 100));
+        const row = document.createElement("div");
+        row.className = "ch-row";
+        row.innerHTML = `
+          <div class="ch-top">
+            <div><span class="ch-name">${r.name}</span><span class="ch-fee">수수료 ${r.fee}%</span></div>
+            <div class="ch-val ${rst.cls}">${won(r.profit)} (${r.margin.toFixed(1)}%)</div>
+          </div>
+          <div class="bar-track"><div class="bar-fill ${rst.cls}" style="width:${r.profit < 0 ? 100 : w}%"></div></div>
+          <div class="ch-sub">
+            <span>정산 예상 ${won(price - r.feeWon - r.delivWon)}</span>
+            <span>수수료 ${won(r.feeWon)}${r.delivWon > 0 ? " · 배달비 " + won(r.delivWon) : ""}</span>
+          </div>`;
+        list.appendChild(row);
+      });
+
+      $("sim100").textContent = won(worst.profit * 100);
+      $("simMonth").textContent = won(worst.profit * 30 * 30);
+    } else {
+      // Price reverse calculation: P - fee%*P - cost = margin%*P  =>  P = cost / (1 - fee% - margin%)
+      const results = channels.map((c) => {
+        const cost = food + (c.usePack ? pack : 0) + (c.isDelivery ? deliv + promo : 0);
+        const denom = 1 - (c.fee + target) / 100;
+        const need = denom > 0.05 ? roundUp100(cost / denom) : 0;
+        const profit = denom > 0.05 ? need - cost - need * (c.fee / 100) : 0;
+        return { ...c, cost, need, profit };
+      });
+
+      const delivOnly = results.filter((r) => r.isDelivery);
+      const highest = delivOnly.reduce((a, b) => (a.need >= b.need ? a : b));
+      const hall = results[0];
+
+      $("heroLabel").textContent = `목표 마진 ${target}% 최소 판매가 (${highest.name})`;
+      $("heroBadge").className = "badge ok";
+      $("heroBadge").textContent = "권장가";
+      $("heroVal").innerHTML = `${Math.round(highest.need).toLocaleString("ko-KR")}<span class="unit">원</span>`;
+      $("meta1K").textContent = "고정 원가 합계";
+      $("meta1V").textContent = won(highest.cost);
+      $("meta2K").textContent = "배달 예상 이익";
+      $("meta2V").textContent = won(highest.profit);
+      $("meta3K").textContent = "홀 권장가";
+      $("meta3V").textContent = won(hall.need);
+
+      $("listTitle").textContent = "채널별 권장 판매가 (100원 올림)";
+      $("listSub").textContent = `목표 마진율 ${target}% 기준`;
+
+      const maxP = Math.max(1, ...results.map((r) => r.need));
+      results.forEach((r) => {
+        const w = Math.max(6, Math.min(100, (r.need / maxP) * 100));
+        const row = document.createElement("div");
+        row.className = "ch-row";
+        row.innerHTML = `
+          <div class="ch-top">
+            <div><span class="ch-name">${r.name}</span><span class="ch-fee">수수료 ${r.fee}%</span></div>
+            <div class="ch-val ok">${r.need > 0 ? won(r.need) : "계산 불가"}</div>
+          </div>
+          <div class="bar-track"><div class="bar-fill ok" style="width:${w}%"></div></div>
+          <div class="ch-sub">
+            <span>원가+부담 ${won(r.cost)}</span>
+            <span>실제 예상 이익 ${won(r.profit)}</span>
+          </div>`;
+        list.appendChild(row);
+      });
+    }
+  }
+
+  // Events
+  $("modeProfit").addEventListener("click", () => {
+    mode = "profit"; saveVal("mode", mode); applyModeUI(); calc();
+  });
+  $("modePrice").addEventListener("click", () => {
+    mode = "price"; saveVal("mode", mode); applyModeUI(); calc();
+  });
+
+  $("toggleFees").addEventListener("click", () => {
+    const open = $("feeBox").classList.toggle("hidden") === false;
+    $("toggleFees").setAttribute("aria-expanded", String(open));
+    $("toggleFeesLabel").textContent = open ? "접기" : "펼치기";
+  });
+
+  ["menuName", "sellPrice", "targetMargin", "foodCost", "packCost", "deliveryFee", "promoCost",
+   "feeHall", "feePack", "feeBaemin", "feeCoupang", "feeYogiyo"].forEach((k) => {
+    $(k).addEventListener("input", () => {
+      saveVal(k, $(k).value);
+      if (k !== "feeHall" && k !== "feePack" && k !== "feeBaemin" && k !== "feeCoupang" && k !== "feeYogiyo") {
+        activePreset = "";
+        saveVal("preset", "");
+        renderPresets();
+      }
+      calc();
+    });
+  });
+
+  renderPresets();
+  applyModeUI();
+  calc();
+})();
+</script>
+</body>
+</html>

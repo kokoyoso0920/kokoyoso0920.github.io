@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>무료 사업 계산기 2종 — 배달앱 순이익·2027 원천징수·주휴수당 | 시트공방스튜디오</title>
+<meta name="description" content="설치 없이 브라우저에서 바로 쓰는 무료 사업 계산기 2종. 배달의민족·쿠팡이츠·요기요 수수료를 뺀 메뉴별 순이익과 판매가 역산, 2027년 사업소득 원천징수 2.2%와 최저시급 10,700원 기준 주휴수당까지 한 번에 계산하세요.">
+<!-- canonical·og:url·og:image는 배포 주소(https://kokoyoso0920.github.io) 기준입니다. 도메인을 바꾸면 이 주소와 sitemap.xml, robots.txt도 함께 바꾸세요. -->
+<link rel="canonical" href="https://kokoyoso0920.github.io/">
+<meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="시트공방스튜디오">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="시트공방스튜디오 · 무료 사업 계산기 2종">
+<meta property="og:description" content="설치 없이 브라우저에서 바로 쓰는 무료 사업 계산기 2종. 배달의민족·쿠팡이츠·요기요 수수료를 뺀 메뉴별 순이익과 판매가 역산, 2027년 사업소득 원천징수 2.2%와 최저시급 10,700원 기준 주휴수당까지 한 번에 계산하세요.">
+<meta property="og:url" content="https://kokoyoso0920.github.io/">
+<meta property="og:image" content="https://kokoyoso0920.github.io/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- ▼ 네이버 서치어드바이저 소유확인: 배포 후 네이버가 준 meta 태그를 이 줄 아래에 추가하세요 -->
+<!-- ▼ Google Search Console 소유확인(URL 접두어 방식): 배포 후 Google이 준 meta 태그를 이 줄 아래에 추가하세요 -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314181F'/%3E%3Crect x='6' y='6' width='8' height='8' rx='2' fill='%234BD08B'/%3E%3Crect x='18' y='6' width='8' height='8' rx='2' fill='%232A7A55'/%3E%3Crect x='6' y='18' width='8' height='8' rx='2' fill='%232A7A55'/%3E%3Crect x='18' y='18' width='8' height='8' rx='2' fill='%234BD08B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "시트공방스튜디오 무료 계산기",
+  "url": "https://kokoyoso0920.github.io/",
+  "inLanguage": "ko-KR",
+  "description": "설치 없이 브라우저에서 바로 쓰는 무료 사업 계산기 2종. 배달의민족·쿠팡이츠·요기요 수수료를 뺀 메뉴별 순이익과 판매가 역산, 2027년 사업소득 원천징수 2.2%와 최저시급 10,700원 기준 주휴수당까지 한 번에 계산하세요.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "시트공방스튜디오",
+    "url": "https://kokoyoso0920.github.io/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "계산기는 정말 무료인가요? 로그인이나 설치가 필요한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 두 계산기 모두 무료이고 회원가입·로그인·앱 설치 없이 브라우저에서 바로 쓸 수 있어요. 스마트폰에서도 같은 주소로 열립니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "입력한 금액이 서버로 전송되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 계산은 모두 브라우저 안에서 이뤄지고, 입력값은 이 기기의 로컬 저장소(localStorage)에만 남아 다음 방문 때 이어서 쓸 수 있어요. 자세한 내용은 개인정보처리방침에서 확인할 수 있어요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "계산 결과를 세금 신고나 급여 지급에 그대로 써도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "참고용이에요. 실제 세액과 급여는 계약 내용, 정산서, 공제 내역에 따라 달라지므로 국세상담센터(126), 고용노동부 상담(1350), 세무사·노무사 등 전문가의 확인을 받으세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "무료 계산기와 크몽 엑셀 시트는 무엇이 다른가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "계산기는 한 번에 빠르게 금액을 가늠하는 무료 도구예요. 크몽의 엑셀 시트는 매달 반복되는 정산·급여·재고·견적 업무를 수식과 대시보드로 자동화해 주는 유료 제품이에요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "휴대폰과 다크 모드에서도 쓸 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 모바일 화면에 맞춰 반응형으로 만들었고, 기기 설정이 다크 모드면 어두운 테마가 자동으로 적용돼요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "새로운 계산기나 업데이트는 어디서 확인하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "이 페이지(계산기 홈)와 각 계산기 페이지의 가이드·FAQ를 확인해 주세요. 문의는 사이트 소개 페이지의 문의처로 보내실 수 있어요."
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --ground: #F6F7F9;
+    --card: #FFFFFF;
+    --fill: #F2F3F5;
+    --text: #111214;
+    --quiet: #646971;
+    --key: #111214;
+    --on-key: #FFFFFF;
+    --track: #E6E8EC;
+    --r-card: 20px;
+    --r-part: 12px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #101114;
+      --card: #1A1C21;
+      --fill: rgb(255 255 255 / .08);
+      --text: #F4F5F7;
+      --quiet: #B0B5C0;
+      --key: #F4F5F7;
+      --on-key: #111214;
+      --track: rgb(255 255 255 / .12);
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--ground);
+    color: var(--text);
+    font-family: "Pretendard Variable", Pretendard, system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    font-variant-numeric: tabular-nums;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-tap-highlight-color: transparent;
+    padding: 16px 16px calc(40px + env(safe-area-inset-bottom));
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; display: grid; gap: 14px; }
+  /* ===== Shared site chrome & article (calc-hub) ===== */
+  :root { --brand: #147A4B; --brand-bg: #E8F6EE; }
+  @media (prefers-color-scheme: dark) {
+    :root { --brand: #4BD08B; --brand-bg: rgb(75 208 139 / .16); }
+  }
+  .site-nav {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 8px 14px; flex-wrap: wrap; padding: 2px 2px 4px;
+  }
+  .brand {
+    display: inline-flex; align-items: center; gap: 8px;
+    text-decoration: none; color: var(--text);
+    font-size: 15px; font-weight: 800; letter-spacing: -0.02em;
+  }
+  .brand-mark {
+    width: 26px; height: 26px; border-radius: 8px; flex: 0 0 auto;
+    background: var(--key); color: var(--on-key);
+    display: inline-grid; place-items: center;
+  }
+  .brand-mark svg { display: block; }
+  .site-links { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; }
+  .site-links a {
+    color: var(--quiet); text-decoration: none; font-size: 13px; font-weight: 600;
+    padding: 8px 0; line-height: 1.2;
+  }
+  .site-links a:hover { color: var(--text); }
+  .site-links a[aria-current="page"] {
+    color: var(--text); text-decoration: underline; text-underline-offset: 4px;
+    text-decoration-thickness: 2px;
+  }
+
+  main { display: grid; gap: 14px; min-width: 0; }
+  .article { display: grid; gap: 14px; min-width: 0; }
+  .section-card {
+    background: var(--card); border-radius: var(--r-card); padding: 20px 18px;
+    display: grid; gap: 12px; min-width: 0;
+  }
+  .section-card h2 {
+    margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em;
+    line-height: 1.32; text-wrap: balance;
+  }
+  .section-card h3 { margin: 8px 0 0; font-size: 15px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.45; }
+  .section-card p, .section-card li { margin: 0; font-size: 14px; line-height: 1.72; }
+  .section-card ul, .section-card ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+  .eyebrow { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .04em; color: var(--brand); }
+  .small { font-size: 12px !important; line-height: 1.6 !important; color: var(--quiet) !important; }
+  a.inline-link { color: var(--brand); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -2px; padding: 2px; }
+  table.data { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 460px; }
+  table.data th, table.data td {
+    text-align: right; padding: 9px 10px; border-bottom: 1px solid var(--track); white-space: nowrap;
+  }
+  table.data th:first-child, table.data td:first-child { text-align: left; }
+  table.data thead th { color: var(--quiet); font-weight: 600; font-size: 12px; }
+  table.data td strong { font-weight: 800; }
+  table.data tbody tr:last-child td { border-bottom: 0; }
+  details.faq { background: var(--fill); border-radius: var(--r-part); padding: 0 14px; }
+  details.faq summary {
+    cursor: pointer; list-style: none; padding: 13px 26px 13px 0;
+    font-size: 14px; font-weight: 700; line-height: 1.45; position: relative;
+  }
+  details.faq summary::-webkit-details-marker { display: none; }
+  details.faq summary::after {
+    content: "+"; position: absolute; right: 2px; top: 10px;
+    font-size: 19px; font-weight: 600; color: var(--quiet); line-height: 1.4;
+  }
+  details.faq[open] summary::after { content: "–"; }
+  details.faq .faq-a { padding: 0 0 14px; font-size: 14px; line-height: 1.72; color: var(--quiet); }
+  details.faq .faq-a p { margin: 0 0 8px; font-size: 14px; line-height: 1.72; }
+  details.faq .faq-a p:last-child { margin-bottom: 0; }
+  .cta-stack { display: grid; gap: 8px; }
+  .cta-alt { background: var(--fill) !important; color: var(--text) !important; }
+  .cta-row { display: grid; gap: 8px; grid-template-columns: 1fr; }
+  @media (min-width: 560px) { .cta-row { grid-template-columns: 1fr 1fr; } }
+  .site-footer { display: grid; gap: 8px; padding: 8px 4px 6px; font-size: 12px; line-height: 1.65; color: var(--quiet); }
+  .site-footer p { margin: 0; }
+  .site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .site-footer a { color: var(--quiet); text-decoration: underline; text-underline-offset: 2px; }
+  .ad-slot {
+    min-height: 90px; display: grid; place-items: center; border-radius: var(--r-part);
+    background: var(--fill); color: var(--quiet); font-size: 12px;
+  }
+  /* ===== Content page extras ===== */
+  .hero { display: grid; gap: 12px; padding: 14px 4px 4px; }
+  .hero h1 {
+    margin: 0; font-size: clamp(27px, 6vw, 40px); font-weight: 800;
+    letter-spacing: -0.03em; line-height: 1.2; text-wrap: balance;
+  }
+  .hero .lead { margin: 0; font-size: 15px; line-height: 1.7; color: var(--quiet); max-width: 680px; }
+  .page-head { display: grid; gap: 8px; padding: 14px 4px 4px; }
+  .page-head h1 { margin: 0; font-size: clamp(24px, 5vw, 34px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.25; }
+  .page-head p { margin: 0; font-size: 13px; line-height: 1.6; color: var(--quiet); }
+  .calc-grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+  @media (min-width: 720px) { .calc-grid { grid-template-columns: 1fr 1fr; } }
+  .calc-card {
+    display: flex; flex-direction: column; gap: 10px; min-width: 0;
+    background: var(--card); border-radius: var(--r-card); padding: 22px 20px;
+    text-decoration: none; color: var(--text);
+    transition: transform 140ms ease-out, box-shadow 140ms ease-out;
+  }
+  .calc-card:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgb(0 0 0 / .08); }
+  .calc-emoji { font-size: 34px; line-height: 1; }
+  .calc-card h2 { margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.3; }
+  .calc-card p { margin: 0; font-size: 14px; line-height: 1.65; color: var(--quiet); flex: 1; }
+  .calc-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .calc-tag { font-size: 12px; font-weight: 600; background: var(--fill); color: var(--quiet); padding: 5px 10px; border-radius: 999px; }
+  .calc-open {
+    display: flex; align-items: center; justify-content: center; min-height: 46px;
+    border-radius: 13px; background: var(--key); color: var(--on-key);
+    font-size: 14px; font-weight: 700; padding: 0 14px; margin-top: 4px;
+  }
+  .cta {
+    display: flex; align-items: center; justify-content: center; text-decoration: none;
+    background: var(--key); color: var(--on-key); font-size: 14px; font-weight: 700;
+    min-height: 48px; border-radius: 14px; padding: 0 16px; text-align: center;
+  }
+  .cta-alt { background: var(--fill); color: var(--text); }
+  .stat-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .stat { background: var(--card); border-radius: 16px; padding: 14px 14px; display: grid; gap: 2px; min-width: 0; }
+  .stat-num { font-size: 21px; font-weight: 800; letter-spacing: -0.02em; color: var(--brand); line-height: 1.2; }
+  .stat-label { font-size: 11px; color: var(--quiet); line-height: 1.45; }
+  @media (max-width: 520px) {
+    .stat-row { grid-template-columns: 1fr; }
+    .stat { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+    .stat-label { text-align: right; }
+  }
+  .prod-list { list-style: none; padding: 0 !important; margin: 0; display: grid; gap: 8px; }
+  .prod-list li { margin: 0; }
+  .prod-link {
+    display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px;
+    background: var(--fill); border-radius: var(--r-part); padding: 12px 14px;
+    text-decoration: none; color: var(--text);
+  }
+  .prod-no {
+    font-size: 11px; font-weight: 800; color: var(--brand); background: var(--brand-bg);
+    padding: 4px 8px; border-radius: 999px; white-space: nowrap;
+  }
+  .prod-name { flex: 1 1 170px; font-size: 14px; font-weight: 700; line-height: 1.45; }
+  .prod-sub { display: block; font-size: 12px; font-weight: 500; color: var(--quiet); line-height: 1.45; }
+  .prod-price { font-size: 12px; font-weight: 700; color: var(--quiet); white-space: nowrap; }
+  .link-cards { display: grid; gap: 8px; grid-template-columns: 1fr; }
+  @media (min-width: 600px) { .link-cards { grid-template-columns: 1fr 1fr; } }
+  .link-card { display: block; background: var(--fill); border-radius: var(--r-part); padding: 14px; text-decoration: none; color: var(--text); }
+  .link-card strong { display: block; font-size: 14px; font-weight: 700; margin-bottom: 2px; }
+  .link-card span { font-size: 12px; color: var(--quiet); line-height: 1.5; }
+  .link-card .go { display: inline-block; margin-top: 6px; font-size: 12px; font-weight: 700; color: var(--brand); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="site-nav" aria-label="사이트 메뉴">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="5" height="5" rx="1.2" fill="currentColor"/><rect x="8" y="1" width="5" height="5" rx="1.2" fill="currentColor" opacity=".55"/><rect x="1" y="8" width="5" height="5" rx="1.2" fill="currentColor" opacity=".55"/><rect x="8" y="8" width="5" height="5" rx="1.2" fill="currentColor"/></svg></span>
+      시트공방스튜디오
+    </a>
+    <div class="site-links">
+      <a href="index.html" aria-current="page">계산기 홈</a>
+      <a href="delivery-margin.html">배달앱 계산기</a>
+      <a href="tax-juhu-2027.html">원천징수·주휴 계산기</a>
+      <a href="about.html">소개</a>
+    </div>
+  </nav>
+  <header class="hero">
+    <p class="eyebrow">시트공방스튜디오 · 무료 계산기</p>
+    <h1>사장님과 프리랜서를 위한<br>무료 사업 계산기 2종</h1>
+    <p class="lead">배달앱 수수료를 빼고 남는 <strong>진짜 순이익</strong>과, 2027년부터 바뀌는 <strong>원천징수 2.2%·주휴수당</strong>을 설치 없이 브라우저에서 바로 계산해 보세요. 입력한 값은 서버가 아닌 내 기기에만 저장됩니다.</p>
+  </header>
+
+  <main class="article">
+    <div class="calc-grid">
+      <a class="calc-card" href="delivery-margin.html">
+        <span class="calc-emoji" aria-hidden="true">🍜</span>
+        <h2>배달앱 순이익·판매가 역산기</h2>
+        <p>배민·쿠팡이츠·요기요 수수료와 배달비·포장비·광고비를 빼고 메뉴 한 개에 실제로 남는 돈을 계산해요. 목표 마진을 남기는 최소 판매가도 거꾸로 알려줘요.</p>
+        <div class="calc-tags">
+          <span class="calc-tag">홀·포장·배달 5개 채널 비교</span>
+          <span class="calc-tag">판매가 역산</span>
+          <span class="calc-tag">판매량 시뮬레이션</span>
+        </div>
+        <span class="calc-open">배달앱 계산기 열기 →</span>
+      </a>
+      <a class="calc-card" href="tax-juhu-2027.html">
+        <span class="calc-emoji" aria-hidden="true">🧮</span>
+        <h2>2027 원천징수 2.2%·주휴수당 계산기</h2>
+        <p>2027년 1월 1일 시행 사업소득 원천징수 2.2%와 2026년 3.3%를 나란히 비교해요. 최저시급 10,700원 기준 주휴수당과 월 총급여도 바로 계산해요.</p>
+        <div class="calc-tags">
+          <span class="calc-tag">세전 ↔ 세후 역산</span>
+          <span class="calc-tag">주휴수당·월급</span>
+          <span class="calc-tag">2027 최저임금 반영</span>
+        </div>
+        <span class="calc-open">원천징수·주휴 계산기 열기 →</span>
+      </a>
+    </div>
+
+    <div class="stat-row" role="list" aria-label="2027년 핵심 수치">
+      <div class="stat" role="listitem"><span class="stat-num">2.2%</span><span class="stat-label">2027 사업소득 원천징수 (소득세+지방세)</span></div>
+      <div class="stat" role="listitem"><span class="stat-num">10,700원</span><span class="stat-label">2027년 최저시급</span></div>
+      <div class="stat" role="listitem"><span class="stat-num">29.4%</span><span class="stat-label">배달 기본 예시 마진율 (등심돈가스 13,000원)</span></div>
+    </div>
+
+  <!--
+    [애드센스 광고 슬롯 자리 — 승인 후 사용]
+    승인 전에는 광고 스크립트를 전혀 넣지 않습니다. (가짜 AdSense ID 없음)
+    승인 후: ① 이 페이지의 head에 AdSense 계정에서 발급받은 실제 스크립트를 추가하고
+             ② AdSense '광고 단위'에서 만든 광고 코드를 이 주석 대신 붙여넣으세요.
+    준비된 스타일: 광고를 감쌀 박스에 class="ad-slot" 을 주면 됩니다.
+  -->
+
+    <section class="section-card" id="guide-delivery">
+      <p class="eyebrow">가이드 요약 ①</p>
+      <h2>배달앱, 판매가 13,000원 메뉴에 3,816원만 남는 이유</h2>
+      <p>배달 주문은 판매가에서 <strong>중개 수수료 → 포장·부자재비 → 배달비 사장님 부담 → 광고·쿠폰 부담 → 식자재 원가</strong> 순서로 비용이 빠져요. 판매가만 보고 가격을 정하면 "팔수록 남는 게 없다"는 느낌이 드는 이유가 바로 여기에 있어요.</p>
+      <p>기본값(판매가 13,000원, 식자재 4,100원, 포장·부자재 700원, 배달비 사장님 부담 3,000원, 광고·쿠폰 500원)으로 계산하면, 홀 판매에서는 8,705원(67.0%)이 남지만 배달의민족(수수료 6.8%)에서는 3,816원(29.4%)까지 줄어들어요. 같은 메뉴라도 채널에 따라 남는 돈이 두 배 이상 차이나는 거예요.</p>
+      <ul>
+        <li><strong>순이익 공식</strong> — 판매가 − 식자재 − 포장·부자재 − 배달비 − 광고·쿠폰 − (판매가 × 수수료율)</li>
+        <li><strong>판매가 역산 공식</strong> — (원가 + 부담) ÷ (1 − 수수료율 − 목표 마진율), 100원 단위 올림</li>
+        <li><strong>꼭 기억할 점</strong> — 수수료율은 요금제·카드 수수료·부가세 처리에 따라 달라요. 정산서에 찍힌 실제 비율로 바꿔서 계산하세요.</li>
+      </ul>
+      <a class="cta" href="delivery-margin.html">배달앱 순이익·판매가 역산기로 계산하기</a>
+    </section>
+
+    <section class="section-card" id="guide-tax">
+      <p class="eyebrow">가이드 요약 ②</p>
+      <h2>2027년 원천징수 2.2%와 최저시급 10,700원, 핵심만 정리</h2>
+      <p>2027년 1월 1일 이후 지급분부터 사업소득 원천징수세율이 3.3%에서 2.2%로 낮아져요(소득세 2% + 지방소득세 0.2%). 계약금이 300만 원이라면 떼는 세금이 99,000원에서 66,000원으로 줄어 실수령액이 33,000원 늘어요. 단, 의료보건 용역·보험모집인·방문판매·음료품 계약배달 등 일부 예외 업종은 3.3%가 그대로 유지돼요.</p>
+      <p>직원을 쓰고 있다면 <strong>2027년 최저시급 10,700원</strong>도 함께 챙겨야 해요. 4주 평균 주 15시간 이상 일하고 그 주의 소정근로일을 모두 나오면, 5인 미만 사업장과 아르바이트에도 주휴수당이 발생해요. 주 20시간 일하면 한 주 주휴수당은 42,800원이에요.</p>
+      <ul>
+        <li><strong>주휴수당 공식</strong> — 1주 소정근로시간 ÷ 40 × 8(최대 8시간) × 시급</li>
+        <li><strong>2027 최저임금 월 환산</strong> — 209시간 기준 2,236,300원 (주휴 8시간 포함)</li>
+        <li><strong>원천징수는 미리 떼는 세금</strong> — 실제 세액은 다음 해 5월 종합소득세 신고에서 정산돼요.</li>
+      </ul>
+      <a class="cta" href="tax-juhu-2027.html">2027 원천징수·주휴수당 계산기로 계산하기</a>
+    </section>
+
+    <section class="section-card" id="faq">
+      <p class="eyebrow">FAQ</p>
+      <h2>자주 묻는 질문</h2>
+      <details class="faq"><summary>계산기는 정말 무료인가요? 로그인이나 설치가 필요한가요?</summary><div class="faq-a"><p>네. 두 계산기 모두 무료이고 회원가입·로그인·앱 설치 없이 브라우저에서 바로 쓸 수 있어요. 스마트폰에서도 같은 주소로 열립니다.</p></div></details>
+      <details class="faq"><summary>입력한 금액이 서버로 전송되나요?</summary><div class="faq-a"><p>아니요. 계산은 모두 브라우저 안에서 이뤄지고, 입력값은 이 기기의 로컬 저장소(localStorage)에만 남아 다음 방문 때 이어서 쓸 수 있어요. 자세한 내용은 <a class="inline-link" href="privacy.html">개인정보처리방침</a>에서 확인할 수 있어요.</p></div></details>
+      <details class="faq"><summary>계산 결과를 세금 신고나 급여 지급에 그대로 써도 되나요?</summary><div class="faq-a"><p>참고용이에요. 실제 세액과 급여는 계약 내용, 정산서, 공제 내역에 따라 달라지므로 국세상담센터(126), 고용노동부 상담(1350), 세무사·노무사 등 전문가의 확인을 받으세요.</p></div></details>
+      <details class="faq"><summary>무료 계산기와 크몽 엑셀 시트는 무엇이 다른가요?</summary><div class="faq-a"><p>계산기는 한 번에 빠르게 금액을 가늠하는 무료 도구예요. 크몽의 엑셀 시트는 매달 반복되는 정산·급여·재고·견적 업무를 수식과 대시보드로 자동화해 주는 유료 제품이에요.</p></div></details>
+      <details class="faq"><summary>휴대폰과 다크 모드에서도 쓸 수 있나요?</summary><div class="faq-a"><p>네. 모바일 화면에 맞춰 반응형으로 만들었고, 기기 설정이 다크 모드면 어두운 테마가 자동으로 적용돼요.</p></div></details>
+      <details class="faq"><summary>새로운 계산기나 업데이트는 어디서 확인하나요?</summary><div class="faq-a"><p>이 페이지(계산기 홈)와 각 계산기 페이지의 가이드·FAQ를 확인해 주세요. 문의는 <a class="inline-link" href="about.html">사이트 소개</a> 페이지의 문의처로 보내실 수 있어요.</p></div></details>
+    </section>
+
+    <section class="section-card" id="products">
+      <p class="eyebrow">크몽 '시트공방스튜디오'</p>
+      <h2>반복되는 정산·급여·재고 업무는 엑셀 키트로</h2>
+      <p>무료 계산기로 감을 잡았다면, 매달 같은 방식으로 반복되는 정산·급여·재고·견적 업무는 엑셀 키트의 수식과 대시보드로 자동화해 보세요. 1호부터 6호까지 크몽 '시트공방스튜디오'에서 만날 수 있어요.</p>
+      <ul class="prod-list">
+        <li><a class="prod-link" href="https://kmong.com/gig/939223" target="_blank" rel="noopener">
+          <span class="prod-no">1호</span>
+          <span class="prod-name">1인 사업자 월 마감 정산 시트<span class="prod-sub">부가세 자동 계산</span></span>
+          <span class="prod-price">19,000원~</span>
+        </a></li>
+        <li><a class="prod-link" href="https://kmong.com/gig/984776" target="_blank" rel="noopener">
+          <span class="prod-no">2호</span>
+          <span class="prod-name">음식점 손익계산서 엑셀<span class="prod-sub">배달앱 수수료 빼고 남는 돈</span></span>
+          <span class="prod-price">19,000원~</span>
+        </a></li>
+        <li><a class="prod-link" href="https://kmong.com/gig/985174" target="_blank" rel="noopener">
+          <span class="prod-no">3호</span>
+          <span class="prod-name">매장 근태·급여 엑셀<span class="prod-sub">주휴수당·급여명세서 자동</span></span>
+          <span class="prod-price">19,000원~</span>
+        </a></li>
+        <li><a class="prod-link" href="https://kmong.com/gig/985002" target="_blank" rel="noopener">
+          <span class="prod-no">4호</span>
+          <span class="prod-name">스마트스토어·쿠팡 마진 엑셀<span class="prod-sub">재고 발주까지 자동화</span></span>
+          <span class="prod-price">24,000원~</span>
+        </a></li>
+        <li><a class="prod-link" href="https://kmong.com/gig/985082" target="_blank" rel="noopener">
+          <span class="prod-no">5호</span>
+          <span class="prod-name">B2B 견적·미수금 엑셀<span class="prod-sub">2027 원천징수 자동화</span></span>
+          <span class="prod-price">19,000원~</span>
+        </a></li>
+        <li><a class="prod-link" href="https://kmong.com/gig/985268" target="_blank" rel="noopener">
+          <span class="prod-no">6호</span>
+          <span class="prod-name">2027 정부지원사업 사업계획서 양식<span class="prod-sub">모두의 창업</span></span>
+          <span class="prod-price">34,000원~</span>
+        </a></li>
+      </ul>
+      <p class="small">※ 가격·구성은 각 크몽 상품 페이지에서 확인하세요. 상품을 누르면 크몽 새 창으로 열립니다.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <nav aria-label="바닥글 메뉴">
+      <a href="index.html">계산기 홈</a>
+      <a href="delivery-margin.html">배달앱 순이익 계산기</a>
+      <a href="tax-juhu-2027.html">2027 원천징수·주휴수당 계산기</a>
+      <a href="about.html">사이트 소개</a>
+      <a href="privacy.html">개인정보처리방침</a>
+    </nav>
+    <p>이 사이트의 계산 결과와 글은 일반적인 참고 정보이며 세무·노무·법률 자문이 아닙니다. 세율·수수료율·최저임금 등은 법령과 계약에 따라 달라질 수 있으니 공식 기관과 정산서를 확인해 주세요.</p>
+    <p>© 2026 시트공방스튜디오 · 무료 계산기 2종</p>
+  </footer>
+</div>
+</body>
+</html>

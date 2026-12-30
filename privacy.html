@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>개인정보처리방침 | 시트공방스튜디오 무료 계산기</title>
+<meta name="description" content="시트공방스튜디오 무료 계산기의 개인정보처리방침입니다. 서버로 수집하는 개인정보가 없고, 입력값은 브라우저에만 저장되며, Google AdSense 쿠키 안내를 포함합니다.">
+<!-- canonical·og:url·og:image는 배포 주소(https://kokoyoso0920.github.io) 기준입니다. 도메인을 바꾸면 이 주소와 sitemap.xml, robots.txt도 함께 바꾸세요. -->
+<link rel="canonical" href="https://kokoyoso0920.github.io/privacy.html">
+<meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="시트공방스튜디오">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="개인정보처리방침 | 시트공방스튜디오 무료 계산기">
+<meta property="og:description" content="시트공방스튜디오 무료 계산기의 개인정보처리방침입니다. 서버로 수집하는 개인정보가 없고, 입력값은 브라우저에만 저장되며, Google AdSense 쿠키 안내를 포함합니다.">
+<meta property="og:url" content="https://kokoyoso0920.github.io/privacy.html">
+<meta property="og:image" content="https://kokoyoso0920.github.io/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- ▼ 네이버 서치어드바이저 소유확인: 배포 후 네이버가 준 meta 태그를 이 줄 아래에 추가하세요 -->
+<!-- ▼ Google Search Console 소유확인(URL 접두어 방식): 배포 후 Google이 준 meta 태그를 이 줄 아래에 추가하세요 -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314181F'/%3E%3Crect x='6' y='6' width='8' height='8' rx='2' fill='%234BD08B'/%3E%3Crect x='18' y='6' width='8' height='8' rx='2' fill='%232A7A55'/%3E%3Crect x='6' y='18' width='8' height='8' rx='2' fill='%232A7A55'/%3E%3Crect x='18' y='18' width='8' height='8' rx='2' fill='%234BD08B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root {
+    --ground: #F6F7F9;
+    --card: #FFFFFF;
+    --fill: #F2F3F5;
+    --text: #111214;
+    --quiet: #646971;
+    --key: #111214;
+    --on-key: #FFFFFF;
+    --track: #E6E8EC;
+    --r-card: 20px;
+    --r-part: 12px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #101114;
+      --card: #1A1C21;
+      --fill: rgb(255 255 255 / .08);
+      --text: #F4F5F7;
+      --quiet: #B0B5C0;
+      --key: #F4F5F7;
+      --on-key: #111214;
+      --track: rgb(255 255 255 / .12);
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--ground);
+    color: var(--text);
+    font-family: "Pretendard Variable", Pretendard, system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    font-variant-numeric: tabular-nums;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-tap-highlight-color: transparent;
+    padding: 16px 16px calc(40px + env(safe-area-inset-bottom));
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; display: grid; gap: 14px; }
+  /* ===== Shared site chrome & article (calc-hub) ===== */
+  :root { --brand: #147A4B; --brand-bg: #E8F6EE; }
+  @media (prefers-color-scheme: dark) {
+    :root { --brand: #4BD08B; --brand-bg: rgb(75 208 139 / .16); }
+  }
+  .site-nav {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 8px 14px; flex-wrap: wrap; padding: 2px 2px 4px;
+  }
+  .brand {
+    display: inline-flex; align-items: center; gap: 8px;
+    text-decoration: none; color: var(--text);
+    font-size: 15px; font-weight: 800; letter-spacing: -0.02em;
+  }
+  .brand-mark {
+    width: 26px; height: 26px; border-radius: 8px; flex: 0 0 auto;
+    background: var(--key); color: var(--on-key);
+    display: inline-grid; place-items: center;
+  }
+  .brand-mark svg { display: block; }
+  .site-links { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; }
+  .site-links a {
+    color: var(--quiet); text-decoration: none; font-size: 13px; font-weight: 600;
+    padding: 8px 0; line-height: 1.2;
+  }
+  .site-links a:hover { color: var(--text); }
+  .site-links a[aria-current="page"] {
+    color: var(--text); text-decoration: underline; text-underline-offset: 4px;
+    text-decoration-thickness: 2px;
+  }
+
+  main { display: grid; gap: 14px; min-width: 0; }
+  .article { display: grid; gap: 14px; min-width: 0; }
+  .section-card {
+    background: var(--card); border-radius: var(--r-card); padding: 20px 18px;
+    display: grid; gap: 12px; min-width: 0;
+  }
+  .section-card h2 {
+    margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em;
+    line-height: 1.32; text-wrap: balance;
+  }
+  .section-card h3 { margin: 8px 0 0; font-size: 15px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.45; }
+  .section-card p, .section-card li { margin: 0; font-size: 14px; line-height: 1.72; }
+  .section-card ul, .section-card ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+  .eyebrow { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .04em; color: var(--brand); }
+  .small { font-size: 12px !important; line-height: 1.6 !important; color: var(--quiet) !important; }
+  a.inline-link { color: var(--brand); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -2px; padding: 2px; }
+  table.data { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 460px; }
+  table.data th, table.data td {
+    text-align: right; padding: 9px 10px; border-bottom: 1px solid var(--track); white-space: nowrap;
+  }
+  table.data th:first-child, table.data td:first-child { text-align: left; }
+  table.data thead th { color: var(--quiet); font-weight: 600; font-size: 12px; }
+  table.data td strong { font-weight: 800; }
+  table.data tbody tr:last-child td { border-bottom: 0; }
+  details.faq { background: var(--fill); border-radius: var(--r-part); padding: 0 14px; }
+  details.faq summary {
+    cursor: pointer; list-style: none; padding: 13px 26px 13px 0;
+    font-size: 14px; font-weight: 700; line-height: 1.45; position: relative;
+  }
+  details.faq summary::-webkit-details-marker { display: none; }
+  details.faq summary::after {
+    content: "+"; position: absolute; right: 2px; top: 10px;
+    font-size: 19px; font-weight: 600; color: var(--quiet); line-height: 1.4;
+  }
+  details.faq[open] summary::after { content: "–"; }
+  details.faq .faq-a { padding: 0 0 14px; font-size: 14px; line-height: 1.72; color: var(--quiet); }
+  details.faq .faq-a p { margin: 0 0 8px; font-size: 14px; line-height: 1.72; }
+  details.faq .faq-a p:last-child { margin-bottom: 0; }
+  .cta-stack { display: grid; gap: 8px; }
+  .cta-alt { background: var(--fill) !important; color: var(--text) !important; }
+  .cta-row { display: grid; gap: 8px; grid-template-columns: 1fr; }
+  @media (min-width: 560px) { .cta-row { grid-template-columns: 1fr 1fr; } }
+  .site-footer { display: grid; gap: 8px; padding: 8px 4px 6px; font-size: 12px; line-height: 1.65; color: var(--quiet); }
+  .site-footer p { margin: 0; }
+  .site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .site-footer a { color: var(--quiet); text-decoration: underline; text-underline-offset: 2px; }
+  .ad-slot {
+    min-height: 90px; display: grid; place-items: center; border-radius: var(--r-part);
+    background: var(--fill); color: var(--quiet); font-size: 12px;
+  }
+  /* ===== Content page extras ===== */
+  .hero { display: grid; gap: 12px; padding: 14px 4px 4px; }
+  .hero h1 {
+    margin: 0; font-size: clamp(27px, 6vw, 40px); font-weight: 800;
+    letter-spacing: -0.03em; line-height: 1.2; text-wrap: balance;
+  }
+  .hero .lead { margin: 0; font-size: 15px; line-height: 1.7; color: var(--quiet); max-width: 680px; }
+  .page-head { display: grid; gap: 8px; padding: 14px 4px 4px; }
+  .page-head h1 { margin: 0; font-size: clamp(24px, 5vw, 34px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.25; }
+  .page-head p { margin: 0; font-size: 13px; line-height: 1.6; color: var(--quiet); }
+  .calc-grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+  @media (min-width: 720px) { .calc-grid { grid-template-columns: 1fr 1fr; } }
+  .calc-card {
+    display: flex; flex-direction: column; gap: 10px; min-width: 0;
+    background: var(--card); border-radius: var(--r-card); padding: 22px 20px;
+    text-decoration: none; color: var(--text);
+    transition: transform 140ms ease-out, box-shadow 140ms ease-out;
+  }
+  .calc-card:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgb(0 0 0 / .08); }
+  .calc-emoji { font-size: 34px; line-height: 1; }
+  .calc-card h2 { margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.3; }
+  .calc-card p { margin: 0; font-size: 14px; line-height: 1.65; color: var(--quiet); flex: 1; }
+  .calc-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .calc-tag { font-size: 12px; font-weight: 600; background: var(--fill); color: var(--quiet); padding: 5px 10px; border-radius: 999px; }
+  .calc-open {
+    display: flex; align-items: center; justify-content: center; min-height: 46px;
+    border-radius: 13px; background: var(--key); color: var(--on-key);
+    font-size: 14px; font-weight: 700; padding: 0 14px; margin-top: 4px;
+  }
+  .cta {
+    display: flex; align-items: center; justify-content: center; text-decoration: none;
+    background: var(--key); color: var(--on-key); font-size: 14px; font-weight: 700;
+    min-height: 48px; border-radius: 14px; padding: 0 16px; text-align: center;
+  }
+  .cta-alt { background: var(--fill); color: var(--text); }
+  .stat-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .stat { background: var(--card); border-radius: 16px; padding: 14px 14px; display: grid; gap: 2px; min-width: 0; }
+  .stat-num { font-size: 21px; font-weight: 800; letter-spacing: -0.02em; color: var(--brand); line-height: 1.2; }
+  .stat-label { font-size: 11px; color: var(--quiet); line-height: 1.45; }
+  @media (max-width: 520px) {
+    .stat-row { grid-template-columns: 1fr; }
+    .stat { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+    .stat-label { text-align: right; }
+  }
+  .prod-list { list-style: none; padding: 0 !important; margin: 0; display: grid; gap: 8px; }
+  .prod-list li { margin: 0; }
+  .prod-link {
+    display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px;
+    background: var(--fill); border-radius: var(--r-part); padding: 12px 14px;
+    text-decoration: none; color: var(--text);
+  }
+  .prod-no {
+    font-size: 11px; font-weight: 800; color: var(--brand); background: var(--brand-bg);
+    padding: 4px 8px; border-radius: 999px; white-space: nowrap;
+  }
+  .prod-name { flex: 1 1 170px; font-size: 14px; font-weight: 700; line-height: 1.45; }
+  .prod-sub { display: block; font-size: 12px; font-weight: 500; color: var(--quiet); line-height: 1.45; }
+  .prod-price { font-size: 12px; font-weight: 700; color: var(--quiet); white-space: nowrap; }
+  .link-cards { display: grid; gap: 8px; grid-template-columns: 1fr; }
+  @media (min-width: 600px) { .link-cards { grid-template-columns: 1fr 1fr; } }
+  .link-card { display: block; background: var(--fill); border-radius: var(--r-part); padding: 14px; text-decoration: none; color: var(--text); }
+  .link-card strong { display: block; font-size: 14px; font-weight: 700; margin-bottom: 2px; }
+  .link-card span { font-size: 12px; color: var(--quiet); line-height: 1.5; }
+  .link-card .go { display: inline-block; margin-top: 6px; font-size: 12px; font-weight: 700; color: var(--brand); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="site-nav" aria-label="사이트 메뉴">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="5" height="5" rx="1.2" fill="currentColor"/><rect x="8" y="1" width="5" height="5" rx="1.2" fill="currentColor" opacity=".55"/><rect x="1" y="8" width="5" height="5" rx="1.2" fill="currentColor" opacity=".55"/><rect x="8" y="8" width="5" height="5" rx="1.2" fill="currentColor"/></svg></span>
+      시트공방스튜디오
+    </a>
+    <div class="site-links">
+      <a href="index.html">계산기 홈</a>
+      <a href="delivery-margin.html">배달앱 계산기</a>
+      <a href="tax-juhu-2027.html">원천징수·주휴 계산기</a>
+      <a href="about.html">소개</a>
+    </div>
+  </nav>
+  <header class="page-head">
+    <p class="eyebrow">시트공방스튜디오 무료 계산기</p>
+    <h1>개인정보처리방침</h1>
+    <p>시행일: 2026년 12월 30일 · 최종 수정일: 2026년 12월 30일</p>
+  </header>
+
+  <main class="article">
+    <section class="section-card">
+      <h2>1. 총칙</h2>
+      <p>시트공방스튜디오(이하 "운영자")는 이용자의 개인정보를 중요하게 생각하며, 「개인정보 보호법」 등 관련 법령을 준수합니다. 본 개인정보처리방침은 운영자가 제공하는 '시트공방스튜디오 무료 계산기' 웹사이트(이하 "사이트")에 적용됩니다.</p>
+      <p>사이트는 회원가입과 로그인 기능이 없으며, 계산을 위해 입력한 값은 서버로 전송되지 않습니다.</p>
+    </section>
+
+    <section class="section-card">
+      <h2>2. 수집하는 개인정보 항목 및 수집 방법</h2>
+      <ul>
+        <li>사이트는 계산기 이용 과정에서 이름, 연락처, 이메일 주소, 위치정보 등 개인정보를 수집하지 않습니다.</li>
+        <li>계산기에 입력한 값(메뉴명, 판매가, 식자재 원가, 포장비, 배달비, 수수료율, 시급, 근무일수·시간 등)은 이용자의 브라우저 로컬 저장소(localStorage)에만 저장되며 운영자의 서버로 전송되지 않습니다.</li>
+        <li>운영자에게 이메일로 문의하는 경우, 이용자가 자발적으로 제공한 이메일 주소와 문의 내용은 문의 응대 목적으로만 사용합니다.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>3. 브라우저 로컬 저장소(localStorage) 이용 안내</h2>
+      <ul>
+        <li><strong>목적</strong> — 다음 방문 시 직전에 입력한 값을 그대로 이어서 쓸 수 있도록 편의를 제공합니다.</li>
+        <li><strong>저장되는 항목</strong> — 두 계산기의 입력값과 선택한 계산 모드·프리셋(예: <code>dmc_...</code>, <code>tj_...</code> 이름의 키).</li>
+        <li><strong>보관 기간</strong> — 이용자가 브라우저의 사이트 데이터를 삭제할 때까지.</li>
+        <li><strong>거부·삭제 방법</strong> — 브라우저 설정의 사이트 데이터/인터넷 사용 기록 삭제에서 이 사이트의 데이터를 삭제하거나, 시크릿(비공개) 창에서 이용하세요. 저장을 거부해도 계산 기능은 그대로 작동하지만 입력값은 유지되지 않습니다.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>4. 쿠키 및 제3자 광고(Google AdSense)</h2>
+      <ul>
+        <li>사이트는 운영 비용 충당을 위해 Google AdSense 등 제3자 광고 서비스를 게재할 수 있습니다.</li>
+        <li>Google을 포함한 제3자 광고 사업자는 쿠키를 사용하여 이용자의 이전 방문 기록을 바탕으로 맞춤형 광고를 게재할 수 있습니다.</li>
+        <li>Google이 광고에 쿠키를 사용하는 방식과 맞춤형 광고를 사용 중지하는 방법은 <a class="inline-link" href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google 광고 정책</a> 및 <a class="inline-link" href="https://adssettings.google.com" target="_blank" rel="noopener">Google 광고 설정</a>에서 확인할 수 있습니다.</li>
+        <li>제3자 광고 사업자는 광고 측정을 위해 웹 비콘·쿠키 등을 사용할 수 있으며, 운영자는 이 과정에서 수집되는 정보를 직접 수집하거나 보관하지 않습니다.</li>
+        <li>브라우저에서 쿠키 저장을 거부하거나 삭제할 수 있으나, 이 경우 맞춤형 광고가 표시되지 않을 수 있습니다.</li>
+        <li>광고 게재를 시작하거나 광고 사업자가 변경되면 본 방침을 갱신하여 안내합니다.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>5. 개인정보의 이용 목적 및 제3자 제공</h2>
+      <p>사이트는 개인정보를 수집하지 않으므로 개인정보를 이용하거나 제3자에게 제공·위탁하지 않습니다.</p>
+      <p>다만 이용자가 문의 이메일로 자발적으로 제공한 정보는 문의 응대 목적 외에는 이용하지 않으며, 이용자의 동의 없이 제3자에게 제공하지 않습니다. 법령에 따라 수사기관 등이 적법한 절차로 요구하는 경우는 예외로 합니다.</p>
+    </section>
+
+    <section class="section-card">
+      <h2>6. 이용자의 권리와 행사 방법</h2>
+      <ul>
+        <li>이용자는 언제든지 브라우저에 저장된 입력값을 직접 삭제할 수 있습니다.</li>
+        <li>문의 이메일로 수집·이용·제공 내역의 열람이나 정정·삭제를 요청할 수 있으며, 운영자는 지체 없이 조치합니다.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>7. 개인정보의 보유 및 파기</h2>
+      <ul>
+        <li>사이트는 서버에 개인정보를 수집·저장하지 않습니다.</li>
+        <li>문의 이메일을 통해 받은 정보는 문의 처리 목적이 달성되면 지체 없이 파기합니다.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>8. 만 14세 미만 아동의 개인정보</h2>
+      <p>사이트는 아동을 주 대상으로 하지 않으며, 만 14세 미만 아동의 개인정보를 알면서 수집하지 않습니다. 보호자가 문의한 경우 관련 절차에 따라 삭제합니다.</p>
+    </section>
+
+    <section class="section-card">
+      <h2>9. 개인정보 보호책임자 및 문의처</h2>
+      <ul>
+        <li><strong>운영자</strong> — 시트공방스튜디오</li>
+        <li><strong>문의 이메일</strong> — [운영자 이메일 입력]</li>
+      </ul>
+      <p>문의 내용을 확인한 뒤 순차적으로 답변드립니다.</p>
+    </section>
+
+    <section class="section-card">
+      <h2>10. 권익침해 구제 방법</h2>
+      <p>개인정보 침해로 피해를 입은 경우 아래 기관에 상담·구제를 신청할 수 있습니다.</p>
+      <ul>
+        <li>개인정보분쟁조정위원회: 1833-6972 (www.kopico.go.kr)</li>
+        <li>개인정보침해신고센터: 118 (privacy.kisa.or.kr)</li>
+        <li>대검찰청: 1301 (www.spo.go.kr)</li>
+        <li>경찰청: 182 (ecrm.police.go.kr)</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>11. 개인정보처리방침의 변경</h2>
+      <p>법령이나 서비스 내용이 바뀌면 본 방침을 개정할 수 있으며, 개정 시 시행일과 변경 내용을 사이트에 게시합니다. 중요한 변경은 최소 7일 전에 사이트를 통해 공지합니다. 이전 버전의 방침 확인이 필요한 경우 문의 이메일로 요청할 수 있습니다.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <nav aria-label="바닥글 메뉴">
+      <a href="index.html">계산기 홈</a>
+      <a href="delivery-margin.html">배달앱 순이익 계산기</a>
+      <a href="tax-juhu-2027.html">2027 원천징수·주휴수당 계산기</a>
+      <a href="about.html">사이트 소개</a>
+      <a href="privacy.html">개인정보처리방침</a>
+    </nav>
+    <p>이 사이트의 계산 결과와 글은 일반적인 참고 정보이며 세무·노무·법률 자문이 아닙니다. 세율·수수료율·최저임금 등은 법령과 계약에 따라 달라질 수 있으니 공식 기관과 정산서를 확인해 주세요.</p>
+    <p>© 2026 시트공방스튜디오 · 무료 계산기 2종</p>
+  </footer>
+</div>
+</body>
+</html>
